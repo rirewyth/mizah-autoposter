@@ -1,17 +1,10 @@
 {
-  "cursor": 97,
+  "cursor": 104,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 96,
+  "totalPosted": 103,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    23,
-    6,
-    16,
-    29,
-    1,
-    37,
-    26,
     34,
     7,
     24,
@@ -34,19 +27,26 @@
     36,
     45,
     30,
-    25
+    25,
+    41,
+    14,
+    6,
+    39,
+    32,
+    3,
+    16
   ],
   "lastPost": {
-    "fileId": "1kxskj82xFIe6IdFY-tCt232a2clQXtCy",
-    "fileName": "Tiktok Enteresan Videolar (657).mp4",
-    "postedAt": "2026-12-05T18:45:59.506Z",
+    "fileId": "1GT52EGogvkp8CJSBDKlq6yyGVTpD6mTg",
+    "fileName": "Ay, Gün Batımı ve Bulut İçerikleri (558).mp4",
+    "postedAt": "2026-12-05T22:46:55.749Z",
     "platforms": [
       "instagram"
     ],
     "instagram": {
       "ok": true,
-      "mediaId": "17995042592865362",
-      "creationId": "17915403288578075"
+      "mediaId": "18349930939287235",
+      "creationId": "17915422269578075"
     },
     "youtube": null
   }
