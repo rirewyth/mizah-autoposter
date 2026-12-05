@@ -1,0 +1,18 @@
+{
+  "name": "mizah-autoposter",
+  "version": "1.0.0",
+  "description": "Google Drive (100k+ video) -> Instagram Reels & YouTube Shorts otomatik paylaşım sistemi (GitHub Actions)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "google-auth": "node scripts/google-oauth-setup.mjs",
+    "index": "node scripts/index-drive.mjs",
+    "check": "node scripts/run.mjs --check",
+    "find-ig": "node scripts/run.mjs --find-ig",
+    "status": "node scripts/run.mjs --status",
+    "dry-run": "node scripts/run.mjs --dry-run",
+    "post": "node scripts/run.mjs"
+  }
+}
