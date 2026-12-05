@@ -1,9 +1,53 @@
 {
-  "cursor": 1,
+  "cursor": 51,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 1,
-  "totalSkipped": 0,
-  "recentCaptionIndexes": [],
-  "lastPost": null
+  "totalPosted": 50,
+  "totalSkipped": 1,
+  "recentCaptionIndexes": [
+    0,
+    47,
+    28,
+    3,
+    13,
+    1,
+    4,
+    8,
+    41,
+    24,
+    22,
+    23,
+    32,
+    34,
+    10,
+    6,
+    40,
+    5,
+    20,
+    45,
+    42,
+    33,
+    18,
+    7,
+    25,
+    39,
+    38,
+    44,
+    17,
+    27
+  ],
+  "lastPost": {
+    "fileId": "17Fl2eIo09R-FbfXXoRFMiTd0vDdkvhPr",
+    "fileName": "Sörf Videoları (1160).mp4",
+    "postedAt": "2026-12-05T14:39:44.996Z",
+    "platforms": [
+      "instagram"
+    ],
+    "instagram": {
+      "ok": true,
+      "mediaId": "18082638764433810",
+      "creationId": "17915372127578075"
+    },
+    "youtube": null
+  }
 }
