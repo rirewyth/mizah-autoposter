@@ -59,10 +59,12 @@ export function getConfig() {
     ytPrivacyStatus: envStr('YT_PRIVACY_STATUS', 'public'),
 
     platforms: envStr('PLATFORMS', 'both').toLowerCase(),
+    igPostsPerRun: envNum('IG_POSTS_PER_RUN', 12),
+    ytPostsPerRun: envNum('YT_POSTS_PER_RUN', 1),
     minDurationSec: envNum('MIN_DURATION_SEC', 3),
     maxDurationSec: envNum('MAX_DURATION_SEC', 90),
     maxFileSizeMb: envNum('MAX_FILE_SIZE_MB', 100),
-    maxVideoAttempts: envNum('MAX_VIDEO_ATTEMPTS', 5),
+    maxVideoAttempts: envNum('MAX_VIDEO_ATTEMPTS', 8),
   };
 }
 

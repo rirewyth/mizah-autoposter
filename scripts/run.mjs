@@ -6,6 +6,7 @@ import { checkDriveFolder, downloadDriveFile } from '../src/drive.mjs';
 import {
   checkInstagramAccount,
   findInstagramAccounts,
+  getInstagramQuota,
   publishInstagramReel,
 } from '../src/instagram.mjs';
 import { checkFfmpegAvailable, prepareVideoIfNeeded } from '../src/media.mjs';
@@ -44,6 +45,10 @@ function sanitizeExt(fileName) {
   const ext = path.extname(fileName || '').toLowerCase();
   if (/^\.[a-z0-9]{2,5}$/.test(ext)) return ext;
   return '.mp4';
+}
+
+function sleep(ms) {
+  return new Promise((r) => setTimeout(r, ms));
 }
 
 async function handleStatus() {
@@ -93,7 +98,10 @@ async function handleCheck(config, targetPlatforms) {
   if (targetPlatforms.includes('instagram')) {
     try {
       const ig = await checkInstagramAccount(config);
-      console.log(`Instagram        : OK -> @${ig.username} (ID: ${ig.id}, gönderi: ${ig.media_count})`);
+      const quota = await getInstagramQuota(config);
+      console.log(
+        `Instagram        : OK -> @${ig.username} (ID: ${ig.id}, gönderi: ${ig.media_count}, 24s kota: ${quota.used}/${quota.total})`
+      );
     } catch (err) {
       hasError = true;
       console.error(`Instagram        : HATA -> ${err.message}`);
@@ -118,6 +126,72 @@ function resolvePlatforms(raw) {
   if (mode === 'instagram' || mode === 'ig') return ['instagram'];
   if (mode === 'youtube' || mode === 'yt') return ['youtube'];
   return ['instagram', 'youtube'];
+}
+
+async function fetchNextValidVideo(queue, state, handledIds, config, slotLabel) {
+  let attempts = 0;
+
+  while (attempts < config.maxVideoAttempts) {
+    while (state.cursor < queue.length && handledIds.has(queue[state.cursor].id)) {
+      state.cursor++;
+    }
+
+    if (state.cursor >= queue.length) {
+      writeState(state);
+      return { exhausted: true };
+    }
+
+    const item = queue[state.cursor];
+    state.cursor++;
+    attempts++;
+
+    console.log(`\n${slotLabel} [deneme ${attempts}/${config.maxVideoAttempts}] Seçilen video: ${item.name} (${item.id})`);
+
+    cleanTmpDir();
+    ensureDir(TMP_DIR);
+    const rawPath = path.join(TMP_DIR, `video_${Date.now()}${sanitizeExt(item.name)}`);
+
+    try {
+      await downloadDriveFile(item.id, rawPath, config);
+    } catch (err) {
+      console.warn(`İndirme hatası, atlanıyor: ${err.message}`);
+      appendLog(SKIPPED_LOG_PATH, {
+        fileId: item.id,
+        fileName: item.name,
+        skippedAt: new Date().toISOString(),
+        reason: `download_error: ${err.message}`,
+      });
+      handledIds.add(item.id);
+      state.totalSkipped++;
+      writeState(state);
+      continue;
+    }
+
+    const prepared = await prepareVideoIfNeeded(rawPath, config);
+    if (!prepared.ok) {
+      console.warn(`Video uygun değil, atlanıyor: ${prepared.reason}`);
+      appendLog(SKIPPED_LOG_PATH, {
+        fileId: item.id,
+        fileName: item.name,
+        skippedAt: new Date().toISOString(),
+        reason: prepared.reason,
+      });
+      handledIds.add(item.id);
+      state.totalSkipped++;
+      writeState(state);
+      continue;
+    }
+
+    const sizeMb = (prepared.info.sizeBytes / (1024 * 1024)).toFixed(2);
+    const durText = prepared.info.duration ? `${prepared.info.duration.toFixed(1)}s` : 'bilinmiyor';
+    console.log(
+      `Video hazır: ${sizeMb} MB, süre: ${durText}, dönüştürme: ${prepared.converted ? 'evet (uyumluluk)' : 'hayır (olduğu gibi)'}`
+    );
+
+    return { exhausted: false, item, prepared };
+  }
+
+  throw new Error(`${config.maxVideoAttempts} denemede uygun video bulunamadı.`);
 }
 
 async function main() {
@@ -150,6 +224,22 @@ async function main() {
   const state = readState();
   const handledIds = readHandledIds();
 
+  let igBudget = targetPlatforms.includes('instagram')
+    ? Number(values['ig-count'] ?? values.count ?? config.igPostsPerRun)
+    : 0;
+  let ytBudget = targetPlatforms.includes('youtube')
+    ? Number(values['yt-count'] ?? (values.count ? Math.min(Number(values.count), config.ytPostsPerRun) : config.ytPostsPerRun))
+    : 0;
+
+  if (!Number.isFinite(igBudget) || igBudget < 0) igBudget = 0;
+  if (!Number.isFinite(ytBudget) || ytBudget < 0) ytBudget = 0;
+
+  const totalBatch = Math.max(igBudget, ytBudget);
+  if (totalBatch === 0) {
+    console.log('Paylaşılacak video sayısı 0 olarak ayarlandı, çıkılıyor.');
+    return;
+  }
+
   if (isDryRun) {
     let idx = state.cursor;
     while (idx < queue.length && handledIds.has(queue[idx].id)) idx++;
@@ -160,91 +250,80 @@ async function main() {
     const nextVideo = queue[idx];
     const captions = generateCaptionPackage(state.recentCaptionIndexes);
     console.log('=== DRY RUN (Paylaşım yapılmadı) ===');
-    console.log('Hedef platformlar :', targetPlatforms.join(', '));
-    console.log('Sıradaki video    :', nextVideo);
-    console.log('\n--- Instagram Caption ---\n' + captions.instagramCaption);
-    console.log('\n--- YouTube Başlık ---\n' + captions.youtubeTitle);
-    console.log('\n--- YouTube Açıklama ---\n' + captions.youtubeDescription);
+    console.log(`Hedef plan        : IG=${igBudget} video, YouTube=${ytBudget} video (toplam ${totalBatch} slot)`);
+    console.log('İlk sıradaki video:', nextVideo);
+    console.log('\n--- Örnek Instagram Caption ---\n' + captions.instagramCaption);
+    console.log('\n--- Örnek YouTube Başlık ---\n' + captions.youtubeTitle);
     return;
   }
 
-  ensureDir(TMP_DIR);
+  // Instagram 24 saatlik canli kotayi kontrol et ki 2207042 hatasina carpmayalim
+  if (igBudget > 0) {
+    try {
+      const quota = await getInstagramQuota(config);
+      console.log(`Instagram 24 saatlik canlı kota: ${quota.used}/${quota.total} (kalan: ${quota.remaining})`);
+      // Guvenlik payi olarak 2 slot birak
+      const safeRemaining = Math.max(0, quota.remaining - 2);
+      if (igBudget > safeRemaining) {
+        console.log(`IG hedefi canlı kotaya göre güncellendi: ${igBudget} -> ${safeRemaining}`);
+        igBudget = safeRemaining;
+      }
+    } catch (err) {
+      console.warn(`Instagram kota sorgusu başarısız (devam ediliyor): ${err.message}`);
+    }
+  }
+
+  const effectiveBatch = Math.max(igBudget, ytBudget);
+  if (effectiveBatch === 0) {
+    console.log('Instagram günlük kotası dolu ve YouTube hedefi 0 — bir sonraki saatte tekrar denenecek.');
+    return;
+  }
+
+  console.log(`\n=== Toplu Paylaşım Başlıyor: IG=${igBudget}, YouTube=${ytBudget} ===`);
+
+  let igPosted = 0;
+  let ytPosted = 0;
+  let igQuotaHit = false;
+  let ytQuotaHit = false;
+  let totalSuccessSlots = 0;
 
   try {
-    let attempts = 0;
+    for (let slot = 1; slot <= effectiveBatch; slot++) {
+      const wantIg = !igQuotaHit && igPosted < igBudget;
+      const wantYt = !ytQuotaHit && ytPosted < ytBudget;
+      if (!wantIg && !wantYt) break;
 
-    while (attempts < config.maxVideoAttempts) {
-      while (state.cursor < queue.length && handledIds.has(queue[state.cursor].id)) {
-        state.cursor++;
-      }
+      const slotPlatforms = [];
+      if (wantIg) slotPlatforms.push('instagram');
+      if (wantYt) slotPlatforms.push('youtube');
 
-      if (state.cursor >= queue.length) {
-        writeState(state);
-        console.log('Kuyruktaki tüm videolar tamamlandı! Yeni videolar için tekrar indeksleyin.');
-        return;
-      }
-
-      const item = queue[state.cursor];
-      state.cursor++;
-      attempts++;
-
-      console.log(`\n[${attempts}/${config.maxVideoAttempts}] Seçilen video: ${item.name} (${item.id})`);
-
-      const rawPath = path.join(TMP_DIR, `video_${attempts}${sanitizeExt(item.name)}`);
-      try {
-        console.log('Drive üzerinden indiriliyor...');
-        await downloadDriveFile(item.id, rawPath, config);
-      } catch (err) {
-        console.warn(`İndirme hatası, atlanıyor: ${err.message}`);
-        appendLog(SKIPPED_LOG_PATH, {
-          fileId: item.id,
-          fileName: item.name,
-          skippedAt: new Date().toISOString(),
-          reason: `download_error: ${err.message}`,
-        });
-        state.totalSkipped++;
-        writeState(state);
-        cleanTmpDir();
-        ensureDir(TMP_DIR);
-        continue;
-      }
-
-      const prepared = await prepareVideoIfNeeded(rawPath, config);
-      if (!prepared.ok) {
-        console.warn(`Video uygun değil, atlanıyor: ${prepared.reason}`);
-        appendLog(SKIPPED_LOG_PATH, {
-          fileId: item.id,
-          fileName: item.name,
-          skippedAt: new Date().toISOString(),
-          reason: prepared.reason,
-        });
-        state.totalSkipped++;
-        writeState(state);
-        cleanTmpDir();
-        ensureDir(TMP_DIR);
-        continue;
-      }
-
-      const sizeMb = (prepared.info.sizeBytes / (1024 * 1024)).toFixed(2);
-      const durText = prepared.info.duration ? `${prepared.info.duration.toFixed(1)}s` : 'bilinmiyor';
-      console.log(
-        `Video hazır: ${sizeMb} MB, süre: ${durText}, dönüştürme: ${prepared.converted ? 'evet (uyumluluk)' : 'hayır (olduğu gibi)'}`
+      const fetched = await fetchNextValidVideo(
+        queue,
+        state,
+        handledIds,
+        config,
+        `[Slot ${slot}/${effectiveBatch} -> ${slotPlatforms.join('+')}]`
       );
 
+      if (fetched.exhausted) {
+        console.log('Kuyruktaki tüm videolar tamamlandı!');
+        break;
+      }
+
+      const { item, prepared } = fetched;
       const captions = generateCaptionPackage(state.recentCaptionIndexes);
       const result = {
         fileId: item.id,
         fileName: item.name,
         postedAt: new Date().toISOString(),
-        platforms: targetPlatforms,
+        platforms: slotPlatforms,
         instagram: null,
         youtube: null,
       };
 
       let anySuccess = false;
-      let anyError = false;
 
-      if (targetPlatforms.includes('instagram')) {
+      if (wantIg) {
         try {
           console.log('Instagram Reels yükleniyor...');
           const igRes = await publishInstagramReel({
@@ -253,16 +332,20 @@ async function main() {
             config,
           });
           result.instagram = { ok: true, ...igRes };
+          igPosted++;
           anySuccess = true;
-          console.log(`Instagram OK! Media ID: ${igRes.mediaId}`);
+          console.log(`Instagram OK (${igPosted}/${igBudget})! Media ID: ${igRes.mediaId}`);
         } catch (err) {
-          anyError = true;
           result.instagram = { ok: false, error: err.message };
           console.error(`Instagram HATA: ${err.message}`);
+          if (/limit|quota|2207042|too many/i.test(err.message)) {
+            console.warn('Instagram günlük yayınlama limitine ulaşıldı, bu çalıştırmada IG durduruluyor.');
+            igQuotaHit = true;
+          }
         }
       }
 
-      if (targetPlatforms.includes('youtube')) {
+      if (wantYt) {
         try {
           console.log('YouTube Shorts yükleniyor...');
           const ytRes = await uploadYouTubeShort({
@@ -273,36 +356,47 @@ async function main() {
             config,
           });
           result.youtube = { ok: true, ...ytRes };
+          ytPosted++;
           anySuccess = true;
-          console.log(`YouTube OK! ${ytRes.url} (${ytRes.privacyStatus})`);
+          console.log(`YouTube OK (${ytPosted}/${ytBudget})! ${ytRes.url} (${ytRes.privacyStatus})`);
         } catch (err) {
-          anyError = true;
           result.youtube = { ok: false, error: err.message };
           console.error(`YouTube HATA: ${err.message}`);
+          if (/quota|uploadLimitExceeded|exceeded/i.test(err.message)) {
+            console.warn('YouTube günlük yükleme kotası doldu, bu çalıştırmada YouTube durduruluyor.');
+            ytQuotaHit = true;
+          }
         }
       }
 
       if (anySuccess) {
+        totalSuccessSlots++;
+        handledIds.add(item.id);
         appendLog(POSTED_LOG_PATH, result);
         state.totalPosted++;
         state.recentCaptionIndexes = captions.updatedRecent;
         state.lastPost = result;
         writeState(state);
-
-        if (anyError) {
-          console.warn('Uyarı: Platformlardan biri başarılı oldu, diğeri hata verdi. Detaylar loglara yazıldı.');
-        }
-        return;
+      } else {
+        // Iki platform da hata verdiyse (ve kota degilse) sonraki slota gecmeden durumu kaydet
+        state.cursor--;
+        writeState(state);
+        if (igQuotaHit && (!wantYt || ytQuotaHit)) break;
+        if (ytQuotaHit && (!wantIg || igQuotaHit)) break;
       }
 
-      // Tum hedef platformlar basarisiz olduysa videoyu skipped olarak kaydetme, hata ile cik
-      // (token suresi dolmus veya API kotasi dolmus olabilir; state.cursor geri alinir)
-      state.cursor--;
-      writeState(state);
-      throw new Error('Hiçbir platforma yükleme yapılamadı. Kimlik bilgilerini ve API kotalarını kontrol edin.');
+      cleanTmpDir();
+
+      // Paylasimlar arasi kisa nefes (Meta rate-limit dostu)
+      if (slot < effectiveBatch && ((!igQuotaHit && igPosted < igBudget) || (!ytQuotaHit && ytPosted < ytBudget))) {
+        await sleep(5000);
+      }
     }
 
-    throw new Error(`${config.maxVideoAttempts} denemede uygun video bulunamadı.`);
+    console.log(`\n=== Çalıştırma Özeti: IG=${igPosted}/${igBudget}, YouTube=${ytPosted}/${ytBudget} ===`);
+    if (totalSuccessSlots === 0 && !igQuotaHit && !ytQuotaHit) {
+      throw new Error('Bu çalıştırmada hiçbir video paylaşılamadı.');
+    }
   } finally {
     cleanTmpDir();
   }

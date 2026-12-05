@@ -2,11 +2,9 @@ name: Mizah Auto-Post (IG Reels + YT Shorts)
 
 on:
   schedule:
-    # Türkiye saati (UTC+3): 12:30, 17:00, 20:30, 23:00 (günde 4 video)
-    - cron: '30 9 * * *'
-    - cron: '0 14 * * *'
-    - cron: '30 17 * * *'
-    - cron: '0 20 * * *'
+    # Her 4 saatte bir (günde 6 tur): TR 03:15, 07:15, 11:15, 15:15, 19:15, 23:15
+    # Varsayılan: tur başına 12 IG Reels + 1 YT Shorts = günde 72 IG Reels + 6 YT Shorts (API tavanı!)
+    - cron: '15 0,4,8,12,16,20 * * *'
   workflow_dispatch:
     inputs:
       platforms:
@@ -17,6 +15,14 @@ on:
           - both
           - instagram
           - youtube
+      ig_count:
+        description: 'Bu turda kaç Instagram Reels atılsın? (boş = 12)'
+        type: string
+        default: ''
+      yt_count:
+        description: 'Bu turda kaç YouTube Shorts atılsın? (boş = 1)'
+        type: string
+        default: ''
       dry_run:
         description: 'Sadece test (paylaşım yapma)'
         type: boolean
@@ -32,7 +38,7 @@ concurrency:
 jobs:
   autopost:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
 
     steps:
       - name: Depoyu çek
@@ -51,7 +57,7 @@ jobs:
             sudo apt-get update && sudo apt-get install -y ffmpeg
           fi
 
-      - name: Sıradaki videoyu paylaş
+      - name: Toplu video paylaşımı
         env:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
@@ -64,6 +70,8 @@ jobs:
           GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION || 'v21.0' }}
           YT_PRIVACY_STATUS: ${{ vars.YT_PRIVACY_STATUS || 'public' }}
           PLATFORMS: ${{ inputs.platforms || vars.PLATFORMS || 'both' }}
+          IG_POSTS_PER_RUN: ${{ inputs.ig_count || vars.IG_POSTS_PER_RUN || '12' }}
+          YT_POSTS_PER_RUN: ${{ inputs.yt_count || vars.YT_POSTS_PER_RUN || '1' }}
           MIN_DURATION_SEC: ${{ vars.MIN_DURATION_SEC || '3' }}
           MAX_DURATION_SEC: ${{ vars.MAX_DURATION_SEC || '90' }}
           MAX_FILE_SIZE_MB: ${{ vars.MAX_FILE_SIZE_MB || '100' }}

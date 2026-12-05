@@ -65,6 +65,21 @@ export async function checkInstagramAccount(config) {
   });
 }
 
+export async function getInstagramQuota(config) {
+  requireInstagramCredentials(config);
+  const res = await graphRequest(`/${config.igUserId}/content_publishing_limit`, config, {
+    params: { fields: 'config,quota_usage' },
+  });
+  const entry = Array.isArray(res.data) ? res.data[0] : null;
+  const total = Number(entry?.config?.quota_total ?? 50);
+  const used = Number(entry?.quota_usage ?? 0);
+  return {
+    total,
+    used,
+    remaining: Math.max(0, total - used),
+  };
+}
+
 export async function findInstagramAccounts(config) {
   if (!config.igAccessToken) {
     throw new Error('IG_ACCESS_TOKEN tanımlı değil.');
