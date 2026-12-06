@@ -1,11 +1,10 @@
 {
-  "cursor": 115,
+  "cursor": 116,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 114,
+  "totalPosted": 115,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    0,
     15,
     9,
     5,
@@ -34,20 +33,22 @@
     7,
     47,
     13,
-    34
+    34,
+    33
   ],
   "lastPost": {
-    "fileId": "1044457iwT6c6t7ayuuaPvIRXkjETL3P4",
-    "fileName": "Kuş Videoları (1217).mp4",
-    "postedAt": "2026-12-06T22:10:03.826Z",
+    "fileId": "17Zr_vQvvm6YrxNwa0lAm3DmjWPNC2vp2",
+    "fileName": "Sörf Videoları (281).mp4",
+    "postedAt": "2026-12-06T22:48:08.462Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18090079319549974",
-      "creationId": "17915559708578075"
-    },
-    "youtube": null
+      "videoId": "z0nLYzdOC6I",
+      "url": "https://youtube.com/shorts/z0nLYzdOC6I",
+      "privacyStatus": "public"
+    }
   }
 }
