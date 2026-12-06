@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       ig_count:
-        description: 'Bu turda kaç Instagram Reels atılsın? (boş = 1)'
+        description: 'Bu turda kaç Instagram Reels atılsın? (boş = 10)'
         type: string
-        default: '1'
+        default: '10'
       dry_run:
         description: 'Sadece test (paylaşım yapma)'
         type: boolean
@@ -55,7 +55,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION || 'v21.0' }}
           PLATFORMS: instagram
-          IG_POSTS_PER_RUN: ${{ inputs.ig_count || vars.IG_POSTS_PER_RUN || '1' }}
+          IG_POSTS_PER_RUN: ${{ inputs.ig_count || vars.IG_POSTS_PER_RUN || '10' }}
           YT_POSTS_PER_RUN: '0'
           MIN_DURATION_SEC: ${{ vars.MIN_DURATION_SEC || '3' }}
           MAX_DURATION_SEC: ${{ vars.MAX_DURATION_SEC || '90' }}
