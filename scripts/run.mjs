@@ -262,8 +262,8 @@ async function main() {
     try {
       const quota = await getInstagramQuota(config);
       console.log(`Instagram 24 saatlik canlı kota: ${quota.used}/${quota.total} (kalan: ${quota.remaining})`);
-      // Guvenlik payi olarak 2 slot birak
-      const safeRemaining = Math.max(0, quota.remaining - 2);
+      // Guvenlik payi olarak 1 slot birak (99/100)
+      const safeRemaining = Math.max(0, quota.remaining - 1);
       if (igBudget > safeRemaining) {
         console.log(`IG hedefi canlı kotaya göre güncellendi: ${igBudget} -> ${safeRemaining}`);
         igBudget = safeRemaining;

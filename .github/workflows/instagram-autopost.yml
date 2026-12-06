@@ -1,0 +1,80 @@
+name: Mizah Instagram (5 Dakikada Bir)
+
+on:
+  schedule:
+    # Her 5 dakikada bir 1 Instagram Reels paylaşır (24 saatlik 100 Reels kotasını canlı kontrol eder)
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      ig_count:
+        description: 'Bu turda kaç Instagram Reels atılsın? (boş = 1)'
+        type: string
+        default: '1'
+      dry_run:
+        description: 'Sadece test (paylaşım yapma)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mizah-autoposter-state
+  cancel-in-progress: false
+
+jobs:
+  instagram-post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Depoyu çek
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Node.js 20 kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: FFmpeg kontrol / kurulum
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+
+      - name: Instagram Reels paylaş
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          GOOGLE_DRIVE_REFRESH_TOKEN: ${{ secrets.GOOGLE_DRIVE_REFRESH_TOKEN }}
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION || 'v21.0' }}
+          PLATFORMS: instagram
+          IG_POSTS_PER_RUN: ${{ inputs.ig_count || vars.IG_POSTS_PER_RUN || '1' }}
+          YT_POSTS_PER_RUN: '0'
+          MIN_DURATION_SEC: ${{ vars.MIN_DURATION_SEC || '3' }}
+          MAX_DURATION_SEC: ${{ vars.MAX_DURATION_SEC || '90' }}
+          MAX_FILE_SIZE_MB: ${{ vars.MAX_FILE_SIZE_MB || '100' }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            node scripts/run.mjs --dry-run
+          else
+            node scripts/run.mjs
+          fi
+
+      - name: Durumu (state & log) kaydet
+        if: always() && inputs.dry_run != true
+        run: |
+          git config user.name "mizah-autoposter-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(ig): update state [skip ci]"
+            git pull --rebase origin "${{ github.ref_name }}"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi

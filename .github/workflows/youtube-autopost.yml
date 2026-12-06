@@ -1,28 +1,16 @@
-name: Mizah Auto-Post (IG Reels + YT Shorts)
+name: Mizah YouTube Shorts (Saatli — Günde 6)
 
 on:
   schedule:
-    # Her 4 saatte bir (günde 6 tur): TR 03:15, 07:15, 11:15, 15:15, 19:15, 23:15
-    # Varsayılan: tur başına 12 IG Reels + 1 YT Shorts = günde 72 IG Reels + 6 YT Shorts (API tavanı!)
+    # Her 4 saatte bir (günde 6 Shorts = YouTube ücretsiz günlük tavanı)
+    # Türkiye saati (UTC+3): 03:15, 07:15, 11:15, 15:15, 19:15, 23:15
     - cron: '15 0,4,8,12,16,20 * * *'
   workflow_dispatch:
     inputs:
-      platforms:
-        description: 'Hangi platformlara atılsın?'
-        type: choice
-        default: 'both'
-        options:
-          - both
-          - instagram
-          - youtube
-      ig_count:
-        description: 'Bu turda kaç Instagram Reels atılsın? (boş = 12)'
-        type: string
-        default: ''
       yt_count:
         description: 'Bu turda kaç YouTube Shorts atılsın? (boş = 1)'
         type: string
-        default: ''
+        default: '1'
       dry_run:
         description: 'Sadece test (paylaşım yapma)'
         type: boolean
@@ -36,9 +24,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  autopost:
+  youtube-post:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 20
 
     steps:
       - name: Depoyu çek
@@ -57,7 +45,7 @@ jobs:
             sudo apt-get update && sudo apt-get install -y ffmpeg
           fi
 
-      - name: Toplu video paylaşımı
+      - name: YouTube Shorts paylaş
         env:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
@@ -65,12 +53,9 @@ jobs:
           GOOGLE_DRIVE_REFRESH_TOKEN: ${{ secrets.GOOGLE_DRIVE_REFRESH_TOKEN }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION || 'v21.0' }}
           YT_PRIVACY_STATUS: ${{ vars.YT_PRIVACY_STATUS || 'public' }}
-          PLATFORMS: ${{ inputs.platforms || vars.PLATFORMS || 'both' }}
-          IG_POSTS_PER_RUN: ${{ inputs.ig_count || vars.IG_POSTS_PER_RUN || '12' }}
+          PLATFORMS: youtube
+          IG_POSTS_PER_RUN: '0'
           YT_POSTS_PER_RUN: ${{ inputs.yt_count || vars.YT_POSTS_PER_RUN || '1' }}
           MIN_DURATION_SEC: ${{ vars.MIN_DURATION_SEC || '3' }}
           MAX_DURATION_SEC: ${{ vars.MAX_DURATION_SEC || '90' }}
@@ -89,7 +74,7 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add -A data/
           if ! git diff --cached --quiet; then
-            git commit -m "chore(autopost): update state [skip ci]"
+            git commit -m "chore(yt): update state [skip ci]"
             git pull --rebase origin "${{ github.ref_name }}"
             git push origin "HEAD:${{ github.ref_name }}"
           fi
