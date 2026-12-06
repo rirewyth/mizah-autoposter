@@ -1,20 +1,10 @@
 {
-  "cursor": 105,
+  "cursor": 115,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 104,
+  "totalPosted": 114,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    7,
-    24,
-    40,
-    13,
-    12,
-    20,
-    22,
-    10,
-    8,
-    17,
     0,
     15,
     9,
@@ -34,21 +24,30 @@
     32,
     3,
     16,
-    1
+    1,
+    42,
+    4,
+    29,
+    40,
+    35,
+    19,
+    7,
+    47,
+    13,
+    34
   ],
   "lastPost": {
-    "fileId": "1rujOmH72Sqn_M_ObYtjZ7g62sneeXckJ",
-    "fileName": "Fitness Videoları (251).mp4",
-    "postedAt": "2026-12-06T14:46:07.627Z",
+    "fileId": "1044457iwT6c6t7ayuuaPvIRXkjETL3P4",
+    "fileName": "Kuş Videoları (1217).mp4",
+    "postedAt": "2026-12-06T22:10:03.826Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "gUjQ8izXbP8",
-      "url": "https://youtube.com/shorts/gUjQ8izXbP8",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18090079319549974",
+      "creationId": "17915559708578075"
+    },
+    "youtube": null
   }
 }
