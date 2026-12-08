@@ -1,20 +1,10 @@
 {
-  "cursor": 137,
+  "cursor": 147,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 136,
+  "totalPosted": 146,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    29,
-    40,
-    35,
-    19,
-    7,
-    47,
-    13,
-    34,
-    33,
-    22,
     43,
     44,
     10,
@@ -34,21 +24,30 @@
     14,
     32,
     3,
-    42
+    42,
+    39,
+    30,
+    2,
+    0,
+    35,
+    41,
+    27,
+    15,
+    29,
+    28
   ],
   "lastPost": {
-    "fileId": "1zjIOqS1vp-yx_DIZClolKOEL_VCUsljj",
-    "fileName": "Enteresan Aletler (502).mp4",
-    "postedAt": "2026-12-08T02:06:28.091Z",
+    "fileId": "1ISFKjrqlREP2RtKP8fs7IrK-FpU3MOYd",
+    "fileName": "Kedi videoları (1193).mp4",
+    "postedAt": "2026-12-08T03:33:33.448Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "aNmsfFj1Ujk",
-      "url": "https://youtube.com/shorts/aNmsfFj1Ujk",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18455625178135131",
+      "creationId": "17915742063578075"
+    },
+    "youtube": null
   }
 }
