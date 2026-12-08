@@ -1,11 +1,10 @@
 {
-  "cursor": 136,
+  "cursor": 137,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 135,
+  "totalPosted": 136,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    4,
     29,
     40,
     35,
@@ -34,20 +33,22 @@
     11,
     14,
     32,
-    3
+    3,
+    42
   ],
   "lastPost": {
-    "fileId": "15WfwrThN8PUn0cuuXx0fhGMvYyo7pixd",
-    "fileName": "Viral Videolar (1895).mp4",
-    "postedAt": "2026-12-07T14:04:07.508Z",
+    "fileId": "1zjIOqS1vp-yx_DIZClolKOEL_VCUsljj",
+    "fileName": "Enteresan Aletler (502).mp4",
+    "postedAt": "2026-12-08T02:06:28.091Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "17917877814290000",
-      "creationId": "17915660313578075"
-    },
-    "youtube": null
+      "videoId": "aNmsfFj1Ujk",
+      "url": "https://youtube.com/shorts/aNmsfFj1Ujk",
+      "privacyStatus": "public"
+    }
   }
 }
