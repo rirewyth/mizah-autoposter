@@ -1,11 +1,10 @@
 {
-  "cursor": 157,
+  "cursor": 158,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 156,
+  "totalPosted": 157,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    18,
     31,
     24,
     26,
@@ -34,20 +33,22 @@
     34,
     38,
     44,
-    8
+    8,
+    10
   ],
   "lastPost": {
-    "fileId": "1mPhs9wab0yGzjnDknUQ8dj7ti4E0q1Aw",
-    "fileName": "Kedi videoları (277).mp4",
-    "postedAt": "2026-12-08T14:59:19.742Z",
+    "fileId": "1g0wHR8Q02f2PPehm9YsBy28nxGA71Kfr",
+    "fileName": "Kadınlara Özel - Komik, Eğlenceli ve Duygusal Videolar (1169).mp4",
+    "postedAt": "2026-12-08T15:33:36.070Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18475531492143860",
-      "creationId": "17915801691578075"
-    },
-    "youtube": null
+      "videoId": "l6dQVlqzCBY",
+      "url": "https://youtube.com/shorts/l6dQVlqzCBY",
+      "privacyStatus": "public"
+    }
   }
 }
