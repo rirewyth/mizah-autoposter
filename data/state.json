@@ -1,11 +1,10 @@
 {
-  "cursor": 179,
+  "cursor": 180,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 178,
+  "totalPosted": 179,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    25,
     1,
     22,
     16,
@@ -34,20 +33,22 @@
     15,
     39,
     41,
-    21
+    21,
+    40
   ],
   "lastPost": {
-    "fileId": "16WyrvK356lCtaDBGaLslivr0Pd_et-u4",
-    "fileName": "Snowboard Videoları (862).mp4",
-    "postedAt": "2026-12-09T12:44:30.018Z",
+    "fileId": "1qfgUhpMWYksBwDrRDbOSv-Lj0CM0NmDK",
+    "fileName": "Araba Videoları (797).mp4",
+    "postedAt": "2026-12-09T17:58:00.429Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18501103612111829",
-      "creationId": "17915922267578075"
-    },
-    "youtube": null
+      "videoId": "Ryo-7eg5Bao",
+      "url": "https://youtube.com/shorts/Ryo-7eg5Bao",
+      "privacyStatus": "public"
+    }
   }
 }
