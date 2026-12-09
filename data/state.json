@@ -1,11 +1,10 @@
 {
-  "cursor": 168,
+  "cursor": 169,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 167,
+  "totalPosted": 168,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    30,
     2,
     0,
     35,
@@ -34,20 +33,22 @@
     12,
     26,
     19,
-    47
+    47,
+    43
   ],
   "lastPost": {
-    "fileId": "1DI3Cn44HnOJNhqGsLGyohSgY6_ZP6Y07",
-    "fileName": "Mma & Boks & Kickboks Videoları (591).mp4",
-    "postedAt": "2026-12-09T01:09:12.506Z",
+    "fileId": "1sgfvALnxvodoZ56sNVlmlTcBEQ-4Nhnj",
+    "fileName": "Yabancı Komik Karışık (633).mp4",
+    "postedAt": "2026-12-09T01:53:04.252Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "17994400830094118",
-      "creationId": "17915863791578075"
-    },
-    "youtube": null
+      "videoId": "_c7MNsN8yFg",
+      "url": "https://youtube.com/shorts/_c7MNsN8yFg",
+      "privacyStatus": "public"
+    }
   }
 }
