@@ -1,20 +1,10 @@
 {
-  "cursor": 169,
+  "cursor": 179,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 168,
+  "totalPosted": 178,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    2,
-    0,
-    35,
-    41,
-    27,
-    15,
-    29,
-    28,
-    33,
-    17,
     25,
     1,
     22,
@@ -34,21 +24,30 @@
     26,
     19,
     47,
-    43
+    43,
+    4,
+    5,
+    14,
+    30,
+    11,
+    3,
+    15,
+    39,
+    41,
+    21
   ],
   "lastPost": {
-    "fileId": "1sgfvALnxvodoZ56sNVlmlTcBEQ-4Nhnj",
-    "fileName": "Yabancı Komik Karışık (633).mp4",
-    "postedAt": "2026-12-09T01:53:04.252Z",
+    "fileId": "16WyrvK356lCtaDBGaLslivr0Pd_et-u4",
+    "fileName": "Snowboard Videoları (862).mp4",
+    "postedAt": "2026-12-09T12:44:30.018Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "_c7MNsN8yFg",
-      "url": "https://youtube.com/shorts/_c7MNsN8yFg",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18501103612111829",
+      "creationId": "17915922267578075"
+    },
+    "youtube": null
   }
 }
