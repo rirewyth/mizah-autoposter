@@ -1,11 +1,10 @@
 {
-  "cursor": 190,
+  "cursor": 191,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 189,
+  "totalPosted": 190,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    46,
     24,
     6,
     37,
@@ -34,20 +33,22 @@
     38,
     8,
     17,
-    22
+    22,
+    1
   ],
   "lastPost": {
-    "fileId": "1hMLbH3XnFccT94nCbKn3EFb8j1p_XAwV",
-    "fileName": "Fail Videolar (407).mp4",
-    "postedAt": "2026-12-10T03:47:18.860Z",
+    "fileId": "1LK-gFbIXI-KePjBArPS1LErHnrViS7QP",
+    "fileName": "2879661123307406255_2046613108.mp4",
+    "postedAt": "2026-12-10T08:52:17.210Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18133447297867660",
-      "creationId": "17916019929578075"
-    },
-    "youtube": null
+      "videoId": "G7EI8K43GVA",
+      "url": "https://youtube.com/shorts/G7EI8K43GVA",
+      "privacyStatus": "public"
+    }
   }
 }
