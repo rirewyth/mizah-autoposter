@@ -1,20 +1,10 @@
 {
-  "cursor": 191,
+  "cursor": 201,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 190,
+  "totalPosted": 200,
   "totalSkipped": 1,
   "recentCaptionIndexes": [
-    24,
-    6,
-    37,
-    12,
-    26,
-    19,
-    47,
-    43,
-    4,
-    5,
     14,
     30,
     11,
@@ -34,21 +24,30 @@
     8,
     17,
     22,
-    1
+    1,
+    23,
+    46,
+    20,
+    37,
+    32,
+    12,
+    35,
+    7,
+    47,
+    29
   ],
   "lastPost": {
-    "fileId": "1LK-gFbIXI-KePjBArPS1LErHnrViS7QP",
-    "fileName": "2879661123307406255_2046613108.mp4",
-    "postedAt": "2026-12-10T08:52:17.210Z",
+    "fileId": "1CgUWQmPU_rQHD8HSs8woyVi-WiItqazJ",
+    "fileName": "Sokak Lezzetleri (631).mp4",
+    "postedAt": "2026-12-10T19:04:05.873Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "G7EI8K43GVA",
-      "url": "https://youtube.com/shorts/G7EI8K43GVA",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18657705343043282",
+      "creationId": "17916148572578075"
+    },
+    "youtube": null
   }
 }
