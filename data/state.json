@@ -1,20 +1,10 @@
 {
-  "cursor": 202,
+  "cursor": 213,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 201,
-  "totalSkipped": 1,
+  "totalPosted": 211,
+  "totalSkipped": 2,
   "recentCaptionIndexes": [
-    30,
-    11,
-    3,
-    15,
-    39,
-    41,
-    21,
-    40,
-    18,
-    13,
     2,
     25,
     42,
@@ -34,21 +24,30 @@
     7,
     47,
     29,
-    0
+    0,
+    4,
+    30,
+    45,
+    24,
+    34,
+    10,
+    31,
+    6,
+    15,
+    16
   ],
   "lastPost": {
-    "fileId": "1kB7S5zKfLHHjObD4hDh_RhQvsUy-ZWh3",
-    "fileName": "Önü Videolu Videolar (879).mp4",
-    "postedAt": "2026-12-11T05:55:48.733Z",
+    "fileId": "1OdoRiOZXKyCLEqW58qn6Pw66CK-uyEFZ",
+    "fileName": "Tiktok Enteresan Videolar (628).mp4",
+    "postedAt": "2026-12-11T09:45:59.387Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "W7lZTi9_CjA",
-      "url": "https://youtube.com/shorts/W7lZTi9_CjA",
-      "privacyStatus": "public"
-    }
+      "mediaId": "17957562291302533",
+      "creationId": "17916255417578075"
+    },
+    "youtube": null
   }
 }
