@@ -1,11 +1,10 @@
 {
-  "cursor": 213,
+  "cursor": 214,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 211,
+  "totalPosted": 212,
   "totalSkipped": 2,
   "recentCaptionIndexes": [
-    2,
     25,
     42,
     28,
@@ -34,20 +33,22 @@
     31,
     6,
     15,
-    16
+    16,
+    5
   ],
   "lastPost": {
-    "fileId": "1OdoRiOZXKyCLEqW58qn6Pw66CK-uyEFZ",
-    "fileName": "Tiktok Enteresan Videolar (628).mp4",
-    "postedAt": "2026-12-11T09:45:59.387Z",
+    "fileId": "1awj9I3FL7QkNOct7JdDRSjYy1E3R2him",
+    "fileName": "Karışık Teknolojik İçerikler (482).mp4",
+    "postedAt": "2026-12-12T01:34:42.705Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "17957562291302533",
-      "creationId": "17916255417578075"
-    },
-    "youtube": null
+      "videoId": "sjvThQYo5MM",
+      "url": "https://youtube.com/shorts/sjvThQYo5MM",
+      "privacyStatus": "public"
+    }
   }
 }
