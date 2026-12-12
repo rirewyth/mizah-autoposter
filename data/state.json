@@ -1,20 +1,10 @@
 {
-  "cursor": 214,
+  "cursor": 225,
   "totalIndexed": 64292,
   "indexedAt": "2026-12-05T13:51:11.139Z",
-  "totalPosted": 212,
-  "totalSkipped": 2,
+  "totalPosted": 222,
+  "totalSkipped": 3,
   "recentCaptionIndexes": [
-    25,
-    42,
-    28,
-    38,
-    8,
-    17,
-    22,
-    1,
-    23,
-    46,
     20,
     37,
     32,
@@ -34,21 +24,30 @@
     6,
     15,
     16,
-    5
+    5,
+    18,
+    3,
+    39,
+    25,
+    27,
+    9,
+    11,
+    17,
+    40,
+    1
   ],
   "lastPost": {
-    "fileId": "1awj9I3FL7QkNOct7JdDRSjYy1E3R2him",
-    "fileName": "Karışık Teknolojik İçerikler (482).mp4",
-    "postedAt": "2026-12-12T01:34:42.705Z",
+    "fileId": "1Oozm0O_EQsZ70-PWBPcPa24GeOFao5nC",
+    "fileName": "Kedi videoları (482).mp4",
+    "postedAt": "2026-12-12T02:58:29.585Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "sjvThQYo5MM",
-      "url": "https://youtube.com/shorts/sjvThQYo5MM",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18071795816623226",
+      "creationId": "17916425253578075"
+    },
+    "youtube": null
   }
 }
