@@ -1,11 +1,10 @@
 {
-  "cursor": 0,
+  "cursor": 1,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 222,
+  "totalPosted": 223,
   "totalSkipped": 3,
   "recentCaptionIndexes": [
-    20,
     37,
     32,
     12,
@@ -34,20 +33,22 @@
     11,
     17,
     40,
-    1
+    1,
+    19
   ],
   "lastPost": {
-    "fileId": "1Oozm0O_EQsZ70-PWBPcPa24GeOFao5nC",
-    "fileName": "Kedi videoları (482).mp4",
-    "postedAt": "2026-12-12T02:58:29.585Z",
+    "fileId": "1WSfWVoQq3T-Rwx3EKM94JbWFAZMx39Jm",
+    "fileName": "Türk & Yabancı Seyahat Tanıtım Videoları (393).mp4",
+    "postedAt": "2026-12-12T17:13:02.731Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18071795816623226",
-      "creationId": "17916425253578075"
-    },
-    "youtube": null
+      "videoId": "SyaLhQMh3Hc",
+      "url": "https://youtube.com/shorts/SyaLhQMh3Hc",
+      "privacyStatus": "public"
+    }
   }
 }
