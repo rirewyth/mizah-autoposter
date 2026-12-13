@@ -1,11 +1,10 @@
 {
-  "cursor": 22,
+  "cursor": 23,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 244,
+  "totalPosted": 245,
   "totalSkipped": 3,
   "recentCaptionIndexes": [
-    39,
     25,
     27,
     9,
@@ -34,20 +33,22 @@
     6,
     16,
     24,
-    13
+    13,
+    28
   ],
   "lastPost": {
-    "fileId": "1SbAABnC3yi9d7HPxUvExNZMrO6LQrOd8",
-    "fileName": "Tiktok Enteresan Videolar (1597).mp4",
-    "postedAt": "2026-12-13T07:11:06.213Z",
+    "fileId": "1hpzlo2_uJC1hfPRMenVfJRZb5F7_1kl6",
+    "fileName": "Kedi videoları (1124).mp4",
+    "postedAt": "2026-12-13T08:38:05.083Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18140462536658210",
-      "creationId": "17916766347578075"
-    },
-    "youtube": null
+      "videoId": "s4pQcFwAPxY",
+      "url": "https://youtube.com/shorts/s4pQcFwAPxY",
+      "privacyStatus": "public"
+    }
   }
 }
