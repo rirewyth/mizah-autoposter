@@ -1,20 +1,10 @@
 {
-  "cursor": 23,
+  "cursor": 33,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 245,
+  "totalPosted": 255,
   "totalSkipped": 3,
   "recentCaptionIndexes": [
-    25,
-    27,
-    9,
-    11,
-    17,
-    40,
-    1,
-    19,
-    8,
-    2,
     46,
     42,
     38,
@@ -34,21 +24,30 @@
     16,
     24,
     13,
-    28
+    28,
+    10,
+    0,
+    35,
+    9,
+    21,
+    5,
+    34,
+    47,
+    19,
+    1
   ],
   "lastPost": {
-    "fileId": "1hpzlo2_uJC1hfPRMenVfJRZb5F7_1kl6",
-    "fileName": "Kedi videoları (1124).mp4",
-    "postedAt": "2026-12-13T08:38:05.083Z",
+    "fileId": "1mT7L19RI3HvcDU8Ue_Xw4pVFYhSMPCTS",
+    "fileName": "Sokak Lezzetleri (740).mp4",
+    "postedAt": "2026-12-13T22:52:59.205Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "s4pQcFwAPxY",
-      "url": "https://youtube.com/shorts/s4pQcFwAPxY",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18033641618874206",
+      "creationId": "17916955578578075"
+    },
+    "youtube": null
   }
 }
