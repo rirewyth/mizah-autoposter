@@ -1,20 +1,10 @@
 {
-  "cursor": 12,
+  "cursor": 22,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 234,
+  "totalPosted": 244,
   "totalSkipped": 3,
   "recentCaptionIndexes": [
-    24,
-    34,
-    10,
-    31,
-    6,
-    15,
-    16,
-    5,
-    18,
-    3,
     39,
     25,
     27,
@@ -34,21 +24,30 @@
     12,
     29,
     4,
-    30
+    30,
+    45,
+    37,
+    33,
+    7,
+    22,
+    14,
+    6,
+    16,
+    24,
+    13
   ],
   "lastPost": {
-    "fileId": "1NrIevbZGti85QaLoqtnQtvzHxWzavQH4",
-    "fileName": "2991692434434499668_56136890361.mp4",
-    "postedAt": "2026-12-12T19:43:32.455Z",
+    "fileId": "1SbAABnC3yi9d7HPxUvExNZMrO6LQrOd8",
+    "fileName": "Tiktok Enteresan Videolar (1597).mp4",
+    "postedAt": "2026-12-13T07:11:06.213Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "dbIuga-KTEI",
-      "url": "https://youtube.com/shorts/dbIuga-KTEI",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18140462536658210",
+      "creationId": "17916766347578075"
+    },
+    "youtube": null
   }
 }
