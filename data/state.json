@@ -1,20 +1,10 @@
 {
-  "cursor": 34,
+  "cursor": 44,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 256,
+  "totalPosted": 266,
   "totalSkipped": 3,
   "recentCaptionIndexes": [
-    42,
-    38,
-    20,
-    26,
-    12,
-    29,
-    4,
-    30,
-    45,
-    37,
     33,
     7,
     22,
@@ -34,21 +24,30 @@
     47,
     19,
     1,
-    27
+    27,
+    23,
+    44,
+    11,
+    25,
+    39,
+    38,
+    18,
+    42,
+    8,
+    26
   ],
   "lastPost": {
-    "fileId": "1vvCUi-lumyDJBW-53mw3jwrFabLqptSS",
-    "fileName": "Tır videoları (39).mp4",
-    "postedAt": "2026-12-14T03:49:27.826Z",
+    "fileId": "1XFFMXx0evZJBVxqHCrBYEcbvrJn52cGp",
+    "fileName": "Motor Videoları (1391).mp4",
+    "postedAt": "2026-12-14T10:23:08.263Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "-GBKUNt-1Dk",
-      "url": "https://youtube.com/shorts/-GBKUNt-1Dk",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18256079773309664",
+      "creationId": "17917057722578075"
+    },
+    "youtube": null
   }
 }
