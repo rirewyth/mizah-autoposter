@@ -1,20 +1,10 @@
 {
-  "cursor": 45,
+  "cursor": 55,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 267,
+  "totalPosted": 277,
   "totalSkipped": 3,
   "recentCaptionIndexes": [
-    7,
-    22,
-    14,
-    6,
-    16,
-    24,
-    13,
-    28,
-    10,
-    0,
     35,
     9,
     21,
@@ -34,21 +24,30 @@
     42,
     8,
     26,
-    12
+    12,
+    20,
+    3,
+    41,
+    31,
+    40,
+    17,
+    14,
+    46,
+    16,
+    30
   ],
   "lastPost": {
-    "fileId": "1ZwhORRWMMgKcHX3NfFD2-i0xW7ieDJRj",
-    "fileName": "Pratik - Eğlenceli - Hoş Videolar (643).mp4",
-    "postedAt": "2026-12-14T20:58:00.754Z",
+    "fileId": "1dF31B5ZEJfdWEPRID-Tl-e7BLwwapwiK",
+    "fileName": "Motor Videoları (1468).mp4",
+    "postedAt": "2026-12-15T07:52:58.146Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "5tzr-HzKAzk",
-      "url": "https://youtube.com/shorts/5tzr-HzKAzk",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18126416333471888",
+      "creationId": "17917341549578075"
+    },
+    "youtube": null
   }
 }
