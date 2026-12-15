@@ -1,11 +1,10 @@
 {
-  "cursor": 55,
+  "cursor": 56,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 277,
+  "totalPosted": 278,
   "totalSkipped": 3,
   "recentCaptionIndexes": [
-    35,
     9,
     21,
     5,
@@ -34,20 +33,22 @@
     14,
     46,
     16,
-    30
+    30,
+    29
   ],
   "lastPost": {
-    "fileId": "1dF31B5ZEJfdWEPRID-Tl-e7BLwwapwiK",
-    "fileName": "Motor Videoları (1468).mp4",
-    "postedAt": "2026-12-15T07:52:58.146Z",
+    "fileId": "1BzQ5ZdEQgRo8altlPg-xnhsuQnhsl7N2",
+    "fileName": "Retro oyun videoları (270).mp4",
+    "postedAt": "2026-12-15T19:35:53.558Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18126416333471888",
-      "creationId": "17917341549578075"
-    },
-    "youtube": null
+      "videoId": "NUel1mwNIq4",
+      "url": "https://youtube.com/shorts/NUel1mwNIq4",
+      "privacyStatus": "public"
+    }
   }
 }
