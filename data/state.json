@@ -1,20 +1,10 @@
 {
-  "cursor": 67,
+  "cursor": 78,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 289,
-  "totalSkipped": 3,
+  "totalPosted": 299,
+  "totalSkipped": 4,
   "recentCaptionIndexes": [
-    25,
-    39,
-    38,
-    18,
-    42,
-    8,
-    26,
-    12,
-    20,
-    3,
     41,
     31,
     40,
@@ -34,21 +24,30 @@
     47,
     32,
     9,
-    27
+    27,
+    1,
+    34,
+    4,
+    44,
+    22,
+    35,
+    39,
+    8,
+    0,
+    12
   ],
   "lastPost": {
-    "fileId": "1hfUqQp54Sr3CKD7Y_eld6KS3ZD9SnOFq",
-    "fileName": "Tekno Festivaller (104).mp4",
-    "postedAt": "2026-12-16T09:13:37.074Z",
+    "fileId": "1rjLdj2dWymO6borRfSoMSd9o0BYTBh5G",
+    "fileName": "Önü Videolu Videolar (103).mp4",
+    "postedAt": "2026-12-16T14:41:17.339Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "VDdVSErSdkc",
-      "url": "https://youtube.com/shorts/VDdVSErSdkc",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18227559229344477",
+      "creationId": "17917554663578075"
+    },
+    "youtube": null
   }
 }
