@@ -1,11 +1,10 @@
 {
-  "cursor": 78,
+  "cursor": 79,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 299,
+  "totalPosted": 300,
   "totalSkipped": 4,
   "recentCaptionIndexes": [
-    41,
     31,
     40,
     17,
@@ -34,20 +33,22 @@
     39,
     8,
     0,
-    12
+    12,
+    38
   ],
   "lastPost": {
-    "fileId": "1rjLdj2dWymO6borRfSoMSd9o0BYTBh5G",
-    "fileName": "Önü Videolu Videolar (103).mp4",
-    "postedAt": "2026-12-16T14:41:17.339Z",
+    "fileId": "1rq-sSgV2aSsr3cc69zWusJ_1VnClmjTM",
+    "fileName": "Fail Videolar (228).mp4",
+    "postedAt": "2026-12-16T21:07:49.893Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18227559229344477",
-      "creationId": "17917554663578075"
-    },
-    "youtube": null
+      "videoId": "WfC-6q0LPqc",
+      "url": "https://youtube.com/shorts/WfC-6q0LPqc",
+      "privacyStatus": "public"
+    }
   }
 }
