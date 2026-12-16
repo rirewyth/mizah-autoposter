@@ -1,11 +1,10 @@
 {
-  "cursor": 66,
+  "cursor": 67,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 288,
+  "totalPosted": 289,
   "totalSkipped": 3,
   "recentCaptionIndexes": [
-    11,
     25,
     39,
     38,
@@ -34,20 +33,22 @@
     36,
     47,
     32,
-    9
+    9,
+    27
   ],
   "lastPost": {
-    "fileId": "1xCcl0DFbJKOOOQ_yuXlW8g8loJSkos9r",
-    "fileName": "Yabancı Komik Karışık (654).mp4",
-    "postedAt": "2026-12-16T03:21:18.987Z",
+    "fileId": "1hfUqQp54Sr3CKD7Y_eld6KS3ZD9SnOFq",
+    "fileName": "Tekno Festivaller (104).mp4",
+    "postedAt": "2026-12-16T09:13:37.074Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "17913563445599653",
-      "creationId": "17917485009578075"
-    },
-    "youtube": null
+      "videoId": "VDdVSErSdkc",
+      "url": "https://youtube.com/shorts/VDdVSErSdkc",
+      "privacyStatus": "public"
+    }
   }
 }
