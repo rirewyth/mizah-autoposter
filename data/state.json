@@ -1,19 +1,10 @@
 {
-  "cursor": 121,
+  "cursor": 130,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 342,
+  "totalPosted": 351,
   "totalSkipped": 4,
   "recentCaptionIndexes": [
-    21,
-    31,
-    37,
-    40,
-    13,
-    32,
-    20,
-    47,
-    19,
     46,
     27,
     4,
@@ -34,19 +25,28 @@
     10,
     6,
     36,
-    41
+    41,
+    35,
+    3,
+    7,
+    23,
+    14,
+    30,
+    40,
+    2,
+    13
   ],
   "lastPost": {
-    "fileId": "19Ouep8Eib-rzwJ3SDVA8tlM5m3XpDZ6G",
-    "fileName": "Dekorasyon ve Ev İçi Aletler (1473).mp4",
-    "postedAt": "2026-12-17T15:35:48.232Z",
+    "fileId": "1JlC8g90tYZJSDmYanDn3d7shrdjYfmm8",
+    "fileName": "Kadınlara Özel - Komik, Eğlenceli ve Duygusal Videolar (611).mp4",
+    "postedAt": "2026-12-17T20:01:05.201Z",
     "platforms": [
       "instagram"
     ],
     "instagram": {
       "ok": true,
-      "mediaId": "18126272500957076",
-      "creationId": "17917697805578075"
+      "mediaId": "18004377879016821",
+      "creationId": "17917726878578075"
     },
     "youtube": null
   }
