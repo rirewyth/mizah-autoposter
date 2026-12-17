@@ -1,20 +1,10 @@
 {
-  "cursor": 131,
+  "cursor": 141,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 352,
+  "totalPosted": 362,
   "totalSkipped": 4,
   "recentCaptionIndexes": [
-    27,
-    4,
-    34,
-    26,
-    1,
-    44,
-    39,
-    28,
-    29,
-    11,
     38,
     45,
     22,
@@ -34,21 +24,30 @@
     40,
     2,
     13,
-    21
+    21,
+    17,
+    20,
+    46,
+    33,
+    31,
+    25,
+    24,
+    37,
+    18,
+    19
   ],
   "lastPost": {
-    "fileId": "1GSOtfTnnBOi8E1BBkO6PMXMVyG6kLAZK",
-    "fileName": "Halay Videoları (557).mp4",
-    "postedAt": "2026-12-17T20:35:58.537Z",
+    "fileId": "1O3uUYTEee1pap8IIzlA4aLVeq2IzpdOG",
+    "fileName": "Halay Videoları (996).mp4",
+    "postedAt": "2026-12-17T23:28:24.290Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "vjBa1Tk3SQE",
-      "url": "https://youtube.com/shorts/vjBa1Tk3SQE",
-      "privacyStatus": "public"
-    }
+      "mediaId": "17933464845432633",
+      "creationId": "17917747128578075"
+    },
+    "youtube": null
   }
 }
