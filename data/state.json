@@ -1,11 +1,10 @@
 {
-  "cursor": 130,
+  "cursor": 131,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 351,
+  "totalPosted": 352,
   "totalSkipped": 4,
   "recentCaptionIndexes": [
-    46,
     27,
     4,
     34,
@@ -34,20 +33,22 @@
     30,
     40,
     2,
-    13
+    13,
+    21
   ],
   "lastPost": {
-    "fileId": "1JlC8g90tYZJSDmYanDn3d7shrdjYfmm8",
-    "fileName": "Kadınlara Özel - Komik, Eğlenceli ve Duygusal Videolar (611).mp4",
-    "postedAt": "2026-12-17T20:01:05.201Z",
+    "fileId": "1GSOtfTnnBOi8E1BBkO6PMXMVyG6kLAZK",
+    "fileName": "Halay Videoları (557).mp4",
+    "postedAt": "2026-12-17T20:35:58.537Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18004377879016821",
-      "creationId": "17917726878578075"
-    },
-    "youtube": null
+      "videoId": "vjBa1Tk3SQE",
+      "url": "https://youtube.com/shorts/vjBa1Tk3SQE",
+      "privacyStatus": "public"
+    }
   }
 }
