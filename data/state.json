@@ -1,11 +1,10 @@
 {
-  "cursor": 163,
+  "cursor": 164,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 383,
+  "totalPosted": 384,
   "totalSkipped": 5,
   "recentCaptionIndexes": [
-    20,
     46,
     33,
     31,
@@ -34,20 +33,22 @@
     11,
     14,
     30,
-    0
+    0,
+    1
   ],
   "lastPost": {
-    "fileId": "19hXnJnZWxzY4SlZX781JDjm6tgWGMrGC",
-    "fileName": "Araba Videoları (720).mp4",
-    "postedAt": "2026-12-18T08:49:27.468Z",
+    "fileId": "1zzxztv9luhV3X-nqcDiLzRvf-88aIaZx",
+    "fileName": "Sörf Videoları (517).mp4",
+    "postedAt": "2026-12-18T15:03:37.621Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18159199903483727",
-      "creationId": "17917795467578075"
-    },
-    "youtube": null
+      "videoId": "i5ftBLcOFtE",
+      "url": "https://youtube.com/shorts/i5ftBLcOFtE",
+      "privacyStatus": "public"
+    }
   }
 }
