@@ -1,19 +1,10 @@
 {
-  "cursor": 164,
+  "cursor": 173,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 384,
+  "totalPosted": 393,
   "totalSkipped": 5,
   "recentCaptionIndexes": [
-    46,
-    33,
-    31,
-    25,
-    24,
-    37,
-    18,
-    19,
-    9,
     39,
     16,
     22,
@@ -34,21 +25,29 @@
     14,
     30,
     0,
-    1
+    1,
+    12,
+    13,
+    7,
+    3,
+    42,
+    41,
+    29,
+    25,
+    37
   ],
   "lastPost": {
-    "fileId": "1zzxztv9luhV3X-nqcDiLzRvf-88aIaZx",
-    "fileName": "Sörf Videoları (517).mp4",
-    "postedAt": "2026-12-18T15:03:37.621Z",
+    "fileId": "1A_rJ3alxH7GNuit0q8V9_zFtOlNXON_C",
+    "fileName": "Yazılı Golf Videoları (964).mp4",
+    "postedAt": "2026-12-18T15:29:19.632Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "i5ftBLcOFtE",
-      "url": "https://youtube.com/shorts/i5ftBLcOFtE",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18100265318669561",
+      "creationId": "17917839993578075"
+    },
+    "youtube": null
   }
 }
