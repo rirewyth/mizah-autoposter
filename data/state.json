@@ -1,11 +1,10 @@
 {
-  "cursor": 194,
+  "cursor": 195,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 414,
+  "totalPosted": 415,
   "totalSkipped": 5,
   "recentCaptionIndexes": [
-    12,
     13,
     7,
     3,
@@ -34,20 +33,22 @@
     28,
     8,
     6,
-    22
+    22,
+    40
   ],
   "lastPost": {
-    "fileId": "1KVVrIYe6nPXQav3ykzZMgsfuHvvRnWRv",
-    "fileName": "Öğrenci Türü Videolar (556).mp4",
-    "postedAt": "2026-12-19T02:32:25.629Z",
+    "fileId": "1_4MnQ0B2PDxQxAVb5FXeIfd-kaOBysMC",
+    "fileName": "Tiktok Enteresan Videolar (1251).mp4",
+    "postedAt": "2026-12-19T05:18:26.812Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18138570866509986",
-      "creationId": "17917904934578075"
-    },
-    "youtube": null
+      "videoId": "LRnYHHOM6zY",
+      "url": "https://youtube.com/shorts/LRnYHHOM6zY",
+      "privacyStatus": "public"
+    }
   }
 }
