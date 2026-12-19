@@ -1,11 +1,10 @@
 {
-  "cursor": 238,
+  "cursor": 239,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 456,
+  "totalPosted": 457,
   "totalSkipped": 7,
   "recentCaptionIndexes": [
-    1,
     25,
     29,
     10,
@@ -34,20 +33,22 @@
     0,
     12,
     28,
-    47
+    47,
+    8
   ],
   "lastPost": {
-    "fileId": "1i8liQd-3CXqbbJ9JowcmnH8O0txnEMtv",
-    "fileName": "Retro oyun videoları (108).mp4",
-    "postedAt": "2026-12-19T21:49:01.476Z",
+    "fileId": "1FBSUxPxSoQVkOv0l638qNgd9amMr7Ql_",
+    "fileName": "3026602862133294848_54922415675.mp4",
+    "postedAt": "2026-12-19T23:05:35.167Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18124556758972231",
-      "creationId": "17918022105578075"
-    },
-    "youtube": null
+      "videoId": "0F1GyJAMjJ8",
+      "url": "https://youtube.com/shorts/0F1GyJAMjJ8",
+      "privacyStatus": "public"
+    }
   }
 }
