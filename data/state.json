@@ -1,20 +1,10 @@
 {
-  "cursor": 206,
+  "cursor": 217,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 425,
-  "totalSkipped": 6,
+  "totalPosted": 435,
+  "totalSkipped": 7,
   "recentCaptionIndexes": [
-    24,
-    36,
-    5,
-    35,
-    16,
-    39,
-    46,
-    17,
-    27,
-    4,
     38,
     45,
     9,
@@ -34,21 +24,30 @@
     0,
     12,
     19,
-    43
+    43,
+    20,
+    1,
+    25,
+    29,
+    10,
+    3,
+    7,
+    2,
+    46,
+    37
   ],
   "lastPost": {
-    "fileId": "1blHWOcQYZcrk_buOwr1YquHXFkh9raHr",
-    "fileName": "Tumblr Romantik Videolar (1506).mp4",
-    "postedAt": "2026-12-19T14:15:21.724Z",
+    "fileId": "1KNkojBeLdwW76iCmifryVi8NiOe5E30Z",
+    "fileName": "Tumblr Romantik Videolar (1455).mp4",
+    "postedAt": "2026-12-19T14:31:42.846Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "keZDnHhr2Y0",
-      "url": "https://youtube.com/shorts/keZDnHhr2Y0",
-      "privacyStatus": "public"
-    }
+      "mediaId": "17934215778430372",
+      "creationId": "17917976451578075"
+    },
+    "youtube": null
   }
 }
