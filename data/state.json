@@ -1,11 +1,10 @@
 {
-  "cursor": 260,
+  "cursor": 261,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 477,
+  "totalPosted": 478,
   "totalSkipped": 8,
   "recentCaptionIndexes": [
-    16,
     45,
     36,
     22,
@@ -34,20 +33,22 @@
     38,
     25,
     10,
-    27
+    27,
+    35
   ],
   "lastPost": {
-    "fileId": "1zpUTS1mymsIBA0BJ9p2ttCF88TLR4P62",
-    "fileName": "Makyaj Videoları (576).mp4",
-    "postedAt": "2026-12-20T04:57:21.464Z",
+    "fileId": "1_oJxeFR51h4wlypYbbgMAJ3LRiJz1uFv",
+    "fileName": "Kedi Videoları (788).mp4",
+    "postedAt": "2026-12-20T05:08:29.928Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18082743788746225",
-      "creationId": "17918065221578075"
-    },
-    "youtube": null
+      "videoId": "H9WpSam2sCM",
+      "url": "https://youtube.com/shorts/H9WpSam2sCM",
+      "privacyStatus": "public"
+    }
   }
 }
