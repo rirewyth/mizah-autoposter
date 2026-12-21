@@ -1,19 +1,10 @@
 {
-  "cursor": 324,
+  "cursor": 333,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 541,
+  "totalPosted": 550,
   "totalSkipped": 8,
   "recentCaptionIndexes": [
-    19,
-    29,
-    5,
-    32,
-    25,
-    28,
-    23,
-    33,
-    41,
     0,
     16,
     26,
@@ -34,19 +25,28 @@
     4,
     24,
     6,
-    22
+    22,
+    21,
+    35,
+    40,
+    18,
+    44,
+    47,
+    20,
+    27,
+    29
   ],
   "lastPost": {
-    "fileId": "1MpE-aFwaXg7941vtLVLQvRk7HtEvhqz3",
-    "fileName": "Fitness Videoları (483).mp4",
-    "postedAt": "2026-12-21T08:01:58.215Z",
+    "fileId": "1v1b2JAg0gt78JltruBgUQI0qRkDPHJrW",
+    "fileName": "Köpek Videoları (400).mp4",
+    "postedAt": "2026-12-21T17:44:38.851Z",
     "platforms": [
       "instagram"
     ],
     "instagram": {
       "ok": true,
-      "mediaId": "18117494701888519",
-      "creationId": "17918221611578075"
+      "mediaId": "18109502840009958",
+      "creationId": "17918279565578075"
     },
     "youtube": null
   }
