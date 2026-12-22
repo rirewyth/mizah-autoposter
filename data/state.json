@@ -1,20 +1,10 @@
 {
-  "cursor": 358,
+  "cursor": 368,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 573,
+  "totalPosted": 583,
   "totalSkipped": 10,
   "recentCaptionIndexes": [
-    40,
-    18,
-    44,
-    47,
-    20,
-    27,
-    29,
-    36,
-    46,
-    43,
     39,
     5,
     25,
@@ -34,21 +24,30 @@
     24,
     14,
     3,
-    7
+    7,
+    6,
+    21,
+    42,
+    4,
+    9,
+    12,
+    1,
+    16,
+    47,
+    27
   ],
   "lastPost": {
-    "fileId": "1eXKwgcjSPUdZZ89JKpjCj3BplTzJN0z-",
-    "fileName": "Asker Videoları (1034).mp4",
-    "postedAt": "2026-12-22T11:40:54.024Z",
+    "fileId": "1kUygNjVrJaFMiMBAz29yfaUrojtNNW_E",
+    "fileName": "Tır videoları (109).mp4",
+    "postedAt": "2026-12-22T12:03:51.607Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "XeTq7aMRJbE",
-      "url": "https://youtube.com/shorts/XeTq7aMRJbE",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18137464129753445",
+      "creationId": "17918384067578075"
+    },
+    "youtube": null
   }
 }
