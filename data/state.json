@@ -1,11 +1,10 @@
 {
-  "cursor": 376,
+  "cursor": 377,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 591,
+  "totalPosted": 592,
   "totalSkipped": 10,
   "recentCaptionIndexes": [
-    8,
     41,
     11,
     30,
@@ -34,20 +33,22 @@
     25,
     32,
     23,
-    0
+    0,
+    40
   ],
   "lastPost": {
-    "fileId": "1H5VpiGAIYlMdxkknd5kHO3iU-FBIy893",
-    "fileName": "Yazılı Golf Videoları (188).mp4",
-    "postedAt": "2026-12-22T19:09:07.337Z",
+    "fileId": "1TW-topItBvE6WlIKwgc-5sgAQO_Z-vh5",
+    "fileName": "Dekorasyon ve Ev İçi Aletler (570).mp4",
+    "postedAt": "2026-12-22T19:23:50.599Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18124731121965447",
-      "creationId": "17918432826578075"
-    },
-    "youtube": null
+      "videoId": "rFcutiSY4fw",
+      "url": "https://youtube.com/shorts/rFcutiSY4fw",
+      "privacyStatus": "public"
+    }
   }
 }
