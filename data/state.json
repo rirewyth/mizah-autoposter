@@ -1,11 +1,10 @@
 {
-  "cursor": 388,
+  "cursor": 389,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 602,
+  "totalPosted": 603,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    7,
     6,
     21,
     42,
@@ -34,20 +33,22 @@
     13,
     38,
     17,
-    37
+    37,
+    24
   ],
   "lastPost": {
-    "fileId": "1MVeWkRVkVyZLolfaw9HuhVq8XYqdq-8L",
-    "fileName": "Motor Videoları (1552).mp4",
-    "postedAt": "2026-12-22T23:53:16.013Z",
+    "fileId": "1v9grkEEaAi3m844o1SAZOYc3oEtFn0Ak",
+    "fileName": "Pasta Videoları (721).mp4",
+    "postedAt": "2026-12-23T00:31:28.619Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "17972536992234293",
-      "creationId": "17918451471578075"
-    },
-    "youtube": null
+      "videoId": "0YGSUQ8sWWo",
+      "url": "https://youtube.com/shorts/0YGSUQ8sWWo",
+      "privacyStatus": "public"
+    }
   }
 }
