@@ -1,20 +1,10 @@
 {
-  "cursor": 399,
+  "cursor": 409,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 613,
+  "totalPosted": 623,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    45,
-    35,
-    20,
-    44,
-    25,
-    32,
-    23,
-    0,
-    40,
-    43,
     2,
     46,
     22,
@@ -34,19 +24,29 @@
     5,
     36,
     19,
-    33
+    33,
+    3,
+    12,
+    14,
+    31,
+    30,
+    15,
+    41,
+    35,
+    4,
+    23
   ],
   "lastPost": {
-    "fileId": "1ABNCS2bTnLXJgy5AgphVN-ZNeZtAtIqY",
-    "fileName": "Öğrenci Türü Videolar (347).mp4",
-    "postedAt": "2026-12-23T03:47:31.201Z",
+    "fileId": "1zTENLs5NYhLNqQ_2FnGw5r2xZReqHdLX",
+    "fileName": "Kedi videoları (689).mp4",
+    "postedAt": "2026-12-23T11:03:19.561Z",
     "platforms": [
       "instagram"
     ],
     "instagram": {
       "ok": true,
-      "mediaId": "18032819036928583",
-      "creationId": "17918469747578075"
+      "mediaId": "18004237968022752",
+      "creationId": "17918507412578075"
     },
     "youtube": null
   }
