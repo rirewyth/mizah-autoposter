@@ -1,11 +1,10 @@
 {
-  "cursor": 451,
+  "cursor": 452,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 665,
+  "totalPosted": 666,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    34,
     39,
     8,
     45,
@@ -34,20 +33,22 @@
     43,
     27,
     19,
-    18
+    18,
+    14
   ],
   "lastPost": {
-    "fileId": "1T37GLTpQ8uyYDAU2-JlNfOlgT4wyUutO",
-    "fileName": "Dünyadan Huzur Verici Seyahat Videoları (569).mp4",
-    "postedAt": "2026-12-24T09:36:59.029Z",
+    "fileId": "1AecET1tOdl5A4iH3bENdR5TRmm_BuWZv",
+    "fileName": "Ay, Gün Batımı ve Bulut İçerikleri (945).mp4",
+    "postedAt": "2026-12-24T11:33:09.044Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18186835798433769",
-      "creationId": "17918630214578075"
-    },
-    "youtube": null
+      "videoId": "SUD9r2VofGA",
+      "url": "https://youtube.com/shorts/SUD9r2VofGA",
+      "privacyStatus": "public"
+    }
   }
 }
