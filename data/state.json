@@ -1,11 +1,10 @@
 {
-  "cursor": 462,
+  "cursor": 463,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 676,
+  "totalPosted": 677,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    38,
     37,
     5,
     31,
@@ -34,20 +33,22 @@
     23,
     13,
     34,
-    45
+    45,
+    29
   ],
   "lastPost": {
-    "fileId": "1qdgE34O15bMopgBOqHB3juxaU8BQfZ6R",
-    "fileName": "Köpek Videoları (1072).mp4",
-    "postedAt": "2026-12-24T16:54:57.863Z",
+    "fileId": "15WNQJ7o_OUKWwY2WuTUzKVeBZ85mZUar",
+    "fileName": "Klasik Arabalar (721).mp4",
+    "postedAt": "2026-12-24T18:48:06.504Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18007694015806369",
-      "creationId": "17918686512578075"
-    },
-    "youtube": null
+      "videoId": "jtXWPs_0gPQ",
+      "url": "https://youtube.com/shorts/jtXWPs_0gPQ",
+      "privacyStatus": "public"
+    }
   }
 }
