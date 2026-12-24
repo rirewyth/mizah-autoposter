@@ -1,11 +1,10 @@
 {
-  "cursor": 431,
+  "cursor": 432,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 645,
+  "totalPosted": 646,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    14,
     31,
     30,
     15,
@@ -34,20 +33,22 @@
     29,
     21,
     2,
-    44
+    44,
+    33
   ],
   "lastPost": {
-    "fileId": "16l3jx4KuKz3DIVUUbITg4YNQW_95oNpn",
-    "fileName": "Araba Videoları (712).mp4",
-    "postedAt": "2026-12-23T22:23:56.240Z",
+    "fileId": "1uMPRN0TTxkr-iWVkphZtyt98wtoC_V6u",
+    "fileName": "Enteresan Meyveler (1073).mp4",
+    "postedAt": "2026-12-24T00:25:52.349Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18119956313228814",
-      "creationId": "17918577084578075"
-    },
-    "youtube": null
+      "videoId": "YusbxI4gi4M",
+      "url": "https://youtube.com/shorts/YusbxI4gi4M",
+      "privacyStatus": "public"
+    }
   }
 }
