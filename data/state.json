@@ -1,20 +1,10 @@
 {
-  "cursor": 463,
+  "cursor": 473,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 677,
+  "totalPosted": 687,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    37,
-    5,
-    31,
-    36,
-    7,
-    12,
-    30,
-    22,
-    24,
-    1,
     28,
     15,
     41,
@@ -34,21 +24,30 @@
     13,
     34,
     45,
-    29
+    29,
+    2,
+    44,
+    38,
+    16,
+    47,
+    21,
+    33,
+    8,
+    20,
+    24
   ],
   "lastPost": {
-    "fileId": "15WNQJ7o_OUKWwY2WuTUzKVeBZ85mZUar",
-    "fileName": "Klasik Arabalar (721).mp4",
-    "postedAt": "2026-12-24T18:48:06.504Z",
+    "fileId": "1PEO8zXuI1_T8AckWZ_6CzmKElbr9Ud8n",
+    "fileName": "Asker Videoları (619).mp4",
+    "postedAt": "2026-12-24T21:46:58.231Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "jtXWPs_0gPQ",
-      "url": "https://youtube.com/shorts/jtXWPs_0gPQ",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18102263597670790",
+      "creationId": "17918715897578075"
+    },
+    "youtube": null
   }
 }
