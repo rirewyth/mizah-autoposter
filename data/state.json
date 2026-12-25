@@ -1,19 +1,10 @@
 {
-  "cursor": 484,
+  "cursor": 493,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 698,
+  "totalPosted": 707,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    32,
-    0,
-    25,
-    4,
-    23,
-    13,
-    34,
-    45,
-    29,
     2,
     44,
     38,
@@ -34,19 +25,28 @@
     46,
     7,
     18,
-    10
+    10,
+    40,
+    42,
+    11,
+    41,
+    36,
+    3,
+    0,
+    27,
+    4
   ],
   "lastPost": {
-    "fileId": "16aSm2SjJLFf2ydAIXK_6nhY67zYIGpZN",
-    "fileName": "Pasta Videoları (931).mp4",
-    "postedAt": "2026-12-25T01:59:16.413Z",
+    "fileId": "1Ihc5mQy5G1p9Bbj8JA751lOkxwGdEp45",
+    "fileName": "Tırmanma Videoları (1566).mp4",
+    "postedAt": "2026-12-25T08:36:29.090Z",
     "platforms": [
       "instagram"
     ],
     "instagram": {
       "ok": true,
-      "mediaId": "18142261462737756",
-      "creationId": "17918738658578075"
+      "mediaId": "18135635387480636",
+      "creationId": "17918784699578075"
     },
     "youtube": null
   }
