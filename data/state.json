@@ -1,20 +1,10 @@
 {
-  "cursor": 505,
+  "cursor": 515,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 719,
+  "totalPosted": 729,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    6,
-    22,
-    31,
-    9,
-    12,
-    46,
-    7,
-    18,
-    10,
-    40,
     42,
     11,
     41,
@@ -34,21 +24,30 @@
     35,
     13,
     29,
-    47
+    47,
+    2,
+    45,
+    6,
+    1,
+    22,
+    9,
+    30,
+    20,
+    12,
+    15
   ],
   "lastPost": {
-    "fileId": "1CezzoA-KMIMI4PBkuX1kKcVWyRDN1EIW",
-    "fileName": "Amatör & Profesyonel Şarkıcılar (624).mp4",
-    "postedAt": "2026-12-25T18:45:27.474Z",
+    "fileId": "181GCzGh9SftLbIl_moWZwdEsxRYXpZub",
+    "fileName": "İnşaat Videoları (1074).mp4",
+    "postedAt": "2026-12-25T21:16:24.182Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "TvfOIbA25g4",
-      "url": "https://youtube.com/shorts/TvfOIbA25g4",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18041485682895357",
+      "creationId": "17918867538578075"
+    },
+    "youtube": null
   }
 }
