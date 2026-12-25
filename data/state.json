@@ -1,20 +1,10 @@
 {
-  "cursor": 494,
+  "cursor": 504,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 708,
+  "totalPosted": 718,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    44,
-    38,
-    16,
-    47,
-    21,
-    33,
-    8,
-    20,
-    24,
-    30,
     5,
     6,
     22,
@@ -34,21 +24,30 @@
     0,
     27,
     4,
-    37
+    37,
+    26,
+    17,
+    43,
+    23,
+    16,
+    19,
+    38,
+    35,
+    13,
+    29
   ],
   "lastPost": {
-    "fileId": "1zbRe09QgfC6eYMp9hjoxnHjTqFLHm3lO",
-    "fileName": "Pasta Videoları (255).mp4",
-    "postedAt": "2026-12-25T11:35:11.423Z",
+    "fileId": "1miatS3mcwAcfOU70lxco2GU9ei28L4PP",
+    "fileName": "Dünyadan Huzur Verici Seyahat Videoları (560).mp4",
+    "postedAt": "2026-12-25T16:03:03.277Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "6TxkJ3S1-zU",
-      "url": "https://youtube.com/shorts/6TxkJ3S1-zU",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18086749865352439",
+      "creationId": "17918837052578075"
+    },
+    "youtube": null
   }
 }
