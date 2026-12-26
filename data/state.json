@@ -1,11 +1,10 @@
 {
-  "cursor": 526,
+  "cursor": 527,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 740,
+  "totalPosted": 741,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    43,
     23,
     16,
     19,
@@ -34,20 +33,22 @@
     33,
     31,
     36,
-    27
+    27,
+    44
   ],
   "lastPost": {
-    "fileId": "1UroVgbiu_J8m_MWIlzmtmjKFGMuPAfRf",
-    "fileName": "Kedi videoları (266).mp4",
-    "postedAt": "2026-12-26T01:17:45.191Z",
+    "fileId": "1hscjIs0GRE1yQqe0S-mcn7aXlLS9a_Ze",
+    "fileName": "Viral Videolar (1760).mp4",
+    "postedAt": "2026-12-26T05:59:12.186Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18438646039144339",
-      "creationId": "17918885469578075"
-    },
-    "youtube": null
+      "videoId": "Tk37n3Z4ehs",
+      "url": "https://youtube.com/shorts/Tk37n3Z4ehs",
+      "privacyStatus": "public"
+    }
   }
 }
