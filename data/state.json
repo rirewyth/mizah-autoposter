@@ -1,20 +1,10 @@
 {
-  "cursor": 558,
+  "cursor": 568,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 772,
+  "totalPosted": 782,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    7,
-    14,
-    40,
-    23,
-    37,
-    26,
-    4,
-    17,
-    16,
-    29,
     10,
     3,
     32,
@@ -34,21 +24,30 @@
     28,
     43,
     27,
-    33
+    33,
+    30,
+    6,
+    46,
+    12,
+    34,
+    8,
+    37,
+    23,
+    14,
+    45
   ],
   "lastPost": {
-    "fileId": "1HCNSScRTy5Uiq6UZzvpuAQ5Ge9lVMLqV",
-    "fileName": "Tırmanma Videoları (1519).mp4",
-    "postedAt": "2026-12-26T20:10:07.148Z",
+    "fileId": "1IBmGuPwPqwV2_Kl2X_cjaGQKOZ7b6fnM",
+    "fileName": "Fitness Videoları (376).mp4",
+    "postedAt": "2026-12-26T22:47:29.328Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "FR49jlJ0V5s",
-      "url": "https://youtube.com/shorts/FR49jlJ0V5s",
-      "privacyStatus": "public"
-    }
+      "mediaId": "17910907161348483",
+      "creationId": "17919010791578075"
+    },
+    "youtube": null
   }
 }
