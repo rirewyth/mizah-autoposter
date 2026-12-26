@@ -1,20 +1,10 @@
 {
-  "cursor": 527,
+  "cursor": 537,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 741,
+  "totalPosted": 751,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    23,
-    16,
-    19,
-    38,
-    35,
-    13,
-    29,
-    47,
-    2,
-    45,
     6,
     1,
     22,
@@ -34,21 +24,30 @@
     31,
     36,
     27,
-    44
+    44,
+    41,
+    7,
+    14,
+    40,
+    23,
+    37,
+    26,
+    4,
+    17,
+    16
   ],
   "lastPost": {
-    "fileId": "1hscjIs0GRE1yQqe0S-mcn7aXlLS9a_Ze",
-    "fileName": "Viral Videolar (1760).mp4",
-    "postedAt": "2026-12-26T05:59:12.186Z",
+    "fileId": "1R3gKD5uIjoLzRfk5pw1AYHtfe0gV61qz",
+    "fileName": "2958364324274201056_51703377823.mp4",
+    "postedAt": "2026-12-26T07:24:40.380Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "Tk37n3Z4ehs",
-      "url": "https://youtube.com/shorts/Tk37n3Z4ehs",
-      "privacyStatus": "public"
-    }
+      "mediaId": "17983070298174175",
+      "creationId": "17918919600578075"
+    },
+    "youtube": null
   }
 }
