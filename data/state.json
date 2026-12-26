@@ -1,11 +1,10 @@
 {
-  "cursor": 515,
+  "cursor": 516,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 729,
+  "totalPosted": 730,
   "totalSkipped": 11,
   "recentCaptionIndexes": [
-    42,
     11,
     41,
     36,
@@ -34,20 +33,22 @@
     30,
     20,
     12,
-    15
+    15,
+    25
   ],
   "lastPost": {
-    "fileId": "181GCzGh9SftLbIl_moWZwdEsxRYXpZub",
-    "fileName": "İnşaat Videoları (1074).mp4",
-    "postedAt": "2026-12-25T21:16:24.182Z",
+    "fileId": "1FUQoqMajElA_44ztYT28VA1C7Lcwd3QZ",
+    "fileName": "Kedi Videoları (1155).mp4",
+    "postedAt": "2026-12-26T00:04:18.895Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18041485682895357",
-      "creationId": "17918867538578075"
-    },
-    "youtube": null
+      "videoId": "_-EY27RYTYA",
+      "url": "https://youtube.com/shorts/_-EY27RYTYA",
+      "privacyStatus": "public"
+    }
   }
 }
