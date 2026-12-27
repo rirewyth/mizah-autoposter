@@ -1,20 +1,10 @@
 {
-  "cursor": 613,
+  "cursor": 623,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 826,
+  "totalPosted": 836,
   "totalSkipped": 12,
   "recentCaptionIndexes": [
-    38,
-    10,
-    17,
-    0,
-    4,
-    26,
-    47,
-    30,
-    20,
-    22,
     29,
     32,
     12,
@@ -34,21 +24,30 @@
     14,
     3,
     19,
-    7
+    7,
+    34,
+    5,
+    37,
+    10,
+    28,
+    18,
+    42,
+    35,
+    39,
+    36
   ],
   "lastPost": {
-    "fileId": "1uau70__DKshZwbprUVj8lcFMWdTtaeem",
-    "fileName": "Sanat Karışık Video (203).mp4",
-    "postedAt": "2026-12-27T20:42:04.685Z",
+    "fileId": "1RhF10sjrXN5DW5X0NVoOwkjFHlBnaPrC",
+    "fileName": "Halay Videoları (34).mp4",
+    "postedAt": "2026-12-27T23:47:07.348Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "UUJb1LMy-Ic",
-      "url": "https://youtube.com/shorts/UUJb1LMy-Ic",
-      "privacyStatus": "public"
-    }
+      "mediaId": "17923694904507766",
+      "creationId": "17919148401578075"
+    },
+    "youtube": null
   }
 }
