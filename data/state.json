@@ -1,20 +1,10 @@
 {
-  "cursor": 580,
+  "cursor": 591,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 794,
-  "totalSkipped": 11,
+  "totalPosted": 804,
+  "totalSkipped": 12,
   "recentCaptionIndexes": [
-    18,
-    19,
-    2,
-    9,
-    28,
-    43,
-    27,
-    33,
-    30,
-    6,
     46,
     12,
     34,
@@ -34,21 +24,30 @@
     5,
     7,
     35,
-    31
+    31,
+    39,
+    11,
+    38,
+    10,
+    17,
+    0,
+    4,
+    26,
+    47,
+    30
   ],
   "lastPost": {
-    "fileId": "1cX3B7R0OsWI4nsqMx6CiXbS2DVosigTR",
-    "fileName": "3043843003161749142_48672097755.mp4",
-    "postedAt": "2026-12-27T05:51:23.644Z",
+    "fileId": "1B68eGe7ZwzEzLgwA0KErBpjrufH3IX5z",
+    "fileName": "Yabancı Komik Karışık (583).mp4",
+    "postedAt": "2026-12-27T08:34:29.683Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "QWWiqEmihfo",
-      "url": "https://youtube.com/shorts/QWWiqEmihfo",
-      "privacyStatus": "public"
-    }
+      "mediaId": "17893985883477165",
+      "creationId": "17919062007578075"
+    },
+    "youtube": null
   }
 }
