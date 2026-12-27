@@ -1,20 +1,10 @@
 {
-  "cursor": 602,
+  "cursor": 612,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 815,
+  "totalPosted": 825,
   "totalSkipped": 12,
   "recentCaptionIndexes": [
-    21,
-    41,
-    16,
-    36,
-    1,
-    5,
-    7,
-    35,
-    31,
-    39,
     11,
     38,
     10,
@@ -34,19 +24,29 @@
     13,
     27,
     2,
-    43
+    43,
+    8,
+    24,
+    25,
+    44,
+    33,
+    6,
+    46,
+    14,
+    3,
+    19
   ],
   "lastPost": {
-    "fileId": "1s6LwHx-b3ytc498MSZzskEG_f5FFZp-k",
-    "fileName": "Öğrenci Türü Videolar (907).mp4",
-    "postedAt": "2026-12-27T15:42:30.000Z",
+    "fileId": "1ipiWb8g7GuiASMNkKY63aUKzi8kCvWvo",
+    "fileName": "Sokak Lezzetleri (347).mp4",
+    "postedAt": "2026-12-27T20:05:51.014Z",
     "platforms": [
       "instagram"
     ],
     "instagram": {
       "ok": true,
-      "mediaId": "18125593705974611",
-      "creationId": "17919106932578075"
+      "mediaId": "18052958264619783",
+      "creationId": "17919130881578075"
     },
     "youtube": null
   }
