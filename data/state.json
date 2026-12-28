@@ -1,11 +1,10 @@
 {
-  "cursor": 644,
+  "cursor": 645,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 857,
+  "totalPosted": 858,
   "totalSkipped": 12,
   "recentCaptionIndexes": [
-    5,
     37,
     10,
     28,
@@ -34,20 +33,22 @@
     32,
     45,
     14,
-    9
+    9,
+    13
   ],
   "lastPost": {
-    "fileId": "1l6H0ZabLNWyt6Tz2HL9OJdtL3AIPbjAh",
-    "fileName": "Türk Karışık Eğlence Videoları (393).mp4",
-    "postedAt": "2026-12-28T12:13:58.166Z",
+    "fileId": "1UjCLB0Y-Gn5k9LLYu47QMZQCCm02yh6W",
+    "fileName": "Kedi videoları (1301).mp4",
+    "postedAt": "2026-12-28T19:07:21.198Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18143304472735344",
-      "creationId": "17919219015578075"
-    },
-    "youtube": null
+      "videoId": "4WCUz6AqwA8",
+      "url": "https://youtube.com/shorts/4WCUz6AqwA8",
+      "privacyStatus": "public"
+    }
   }
 }
