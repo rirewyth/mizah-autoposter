@@ -1,20 +1,10 @@
 {
-  "cursor": 623,
+  "cursor": 633,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 836,
+  "totalPosted": 846,
   "totalSkipped": 12,
   "recentCaptionIndexes": [
-    29,
-    32,
-    12,
-    9,
-    15,
-    13,
-    27,
-    2,
-    43,
-    8,
     24,
     25,
     44,
@@ -34,19 +24,29 @@
     42,
     35,
     39,
-    36
+    36,
+    40,
+    23,
+    17,
+    29,
+    31,
+    16,
+    4,
+    47,
+    0,
+    21
   ],
   "lastPost": {
-    "fileId": "1RhF10sjrXN5DW5X0NVoOwkjFHlBnaPrC",
-    "fileName": "Halay Videoları (34).mp4",
-    "postedAt": "2026-12-27T23:47:07.348Z",
+    "fileId": "1TFjg5O5o85Pyj16FYfQTIznKD_xLTELF",
+    "fileName": "Voleybol Videoları (821).mp4",
+    "postedAt": "2026-12-28T03:27:57.605Z",
     "platforms": [
       "instagram"
     ],
     "instagram": {
       "ok": true,
-      "mediaId": "17923694904507766",
-      "creationId": "17919148401578075"
+      "mediaId": "18179957137503997",
+      "creationId": "17919170736578075"
     },
     "youtube": null
   }
