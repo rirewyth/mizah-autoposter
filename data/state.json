@@ -1,11 +1,10 @@
 {
-  "cursor": 698,
+  "cursor": 699,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 911,
+  "totalPosted": 912,
   "totalSkipped": 12,
   "recentCaptionIndexes": [
-    11,
     36,
     1,
     33,
@@ -34,20 +33,22 @@
     10,
     16,
     37,
-    18
+    18,
+    8
   ],
   "lastPost": {
-    "fileId": "1s9lnNB9uqjxtfJv-_SOVSERJgIaqf7eC",
-    "fileName": "Tiktok Enteresan Videolar (951).mp4",
-    "postedAt": "2026-12-30T01:37:05.770Z",
+    "fileId": "1XcDK-vRcmTuEwQDurIChnGnNTjNYpfl9",
+    "fileName": "Snowboard Videoları (78).mp4",
+    "postedAt": "2026-12-30T06:37:01.028Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18085052780415702",
-      "creationId": "17919432972578075"
-    },
-    "youtube": null
+      "videoId": "A-22JXhhbz4",
+      "url": "https://youtube.com/shorts/A-22JXhhbz4",
+      "privacyStatus": "public"
+    }
   }
 }
