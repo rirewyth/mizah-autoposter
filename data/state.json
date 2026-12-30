@@ -1,19 +1,10 @@
 {
-  "cursor": 699,
+  "cursor": 708,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 912,
+  "totalPosted": 921,
   "totalSkipped": 12,
   "recentCaptionIndexes": [
-    36,
-    1,
-    33,
-    28,
-    21,
-    17,
-    13,
-    5,
-    44,
     14,
     41,
     12,
@@ -34,21 +25,29 @@
     16,
     37,
     18,
-    8
+    8,
+    29,
+    6,
+    47,
+    42,
+    11,
+    1,
+    38,
+    34,
+    35
   ],
   "lastPost": {
-    "fileId": "1XcDK-vRcmTuEwQDurIChnGnNTjNYpfl9",
-    "fileName": "Snowboard Videoları (78).mp4",
-    "postedAt": "2026-12-30T06:37:01.028Z",
+    "fileId": "1Ts5L9w-5wGS6fZLt_xzBW7iwKUOR5UZ_",
+    "fileName": "Komik Maymun Videoları (363).mp4",
+    "postedAt": "2026-12-30T08:38:23.618Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "A-22JXhhbz4",
-      "url": "https://youtube.com/shorts/A-22JXhhbz4",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18109308368161028",
+      "creationId": "17919470283578075"
+    },
+    "youtube": null
   }
 }
