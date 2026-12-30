@@ -1,20 +1,10 @@
 {
-  "cursor": 720,
+  "cursor": 730,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 933,
+  "totalPosted": 943,
   "totalSkipped": 12,
   "recentCaptionIndexes": [
-    24,
-    2,
-    25,
-    20,
-    10,
-    16,
-    37,
-    18,
-    8,
-    29,
     6,
     47,
     42,
@@ -34,21 +24,30 @@
     28,
     23,
     0,
-    15
+    15,
+    27,
+    17,
+    30,
+    40,
+    26,
+    2,
+    10,
+    19,
+    21,
+    41
   ],
   "lastPost": {
-    "fileId": "13ym1NDr91fc_Zj9j1rDc4cR214FzcwBF",
-    "fileName": "Köpek Videoları (1217).mp4",
-    "postedAt": "2026-12-30T22:11:48.047Z",
+    "fileId": "1WvOeyPZQO1nSljMKXTPE6uMXBcSQ1oRp",
+    "fileName": "Amatör & Profesyonel Şarkıcılar (109).mp4",
+    "postedAt": "2026-12-30T22:28:27.958Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "7wrpl_nqQB0",
-      "url": "https://youtube.com/shorts/7wrpl_nqQB0",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18479455930189166",
+      "creationId": "17919549723578075"
+    },
+    "youtube": null
   }
 }
