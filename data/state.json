@@ -1,20 +1,10 @@
 {
-  "cursor": 688,
+  "cursor": 698,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 901,
+  "totalPosted": 911,
   "totalSkipped": 12,
   "recentCaptionIndexes": [
-    31,
-    40,
-    18,
-    6,
-    47,
-    42,
-    34,
-    39,
-    35,
-    43,
     11,
     36,
     1,
@@ -34,21 +24,30 @@
     15,
     4,
     30,
-    19
+    19,
+    26,
+    3,
+    24,
+    2,
+    25,
+    20,
+    10,
+    16,
+    37,
+    18
   ],
   "lastPost": {
-    "fileId": "1vtRDV7Wd7oLx0f6UpElTRAUrjBmOKzXe",
-    "fileName": "Yabancı Komik Memesler (112).mp4",
-    "postedAt": "2026-12-29T22:14:46.031Z",
+    "fileId": "1s9lnNB9uqjxtfJv-_SOVSERJgIaqf7eC",
+    "fileName": "Tiktok Enteresan Videolar (951).mp4",
+    "postedAt": "2026-12-30T01:37:05.770Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "jxPE9dPufic",
-      "url": "https://youtube.com/shorts/jxPE9dPufic",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18085052780415702",
+      "creationId": "17919432972578075"
+    },
+    "youtube": null
   }
 }
