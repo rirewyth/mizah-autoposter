@@ -1,11 +1,10 @@
 {
-  "cursor": 752,
+  "cursor": 753,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 964,
+  "totalPosted": 965,
   "totalSkipped": 13,
   "recentCaptionIndexes": [
-    17,
     30,
     40,
     26,
@@ -34,20 +33,22 @@
     1,
     23,
     44,
-    3
+    3,
+    45
   ],
   "lastPost": {
-    "fileId": "15aiA2rqmNXAl17huUPC76Lb907DKH_bH",
-    "fileName": "Halay Videoları (639).mp4",
-    "postedAt": "2026-12-31T10:06:12.200Z",
+    "fileId": "1izouesQ7l3Nw8xaDUdqYSpFACAp_Esi_",
+    "fileName": "Dekorasyon ve Ev İçi Aletler (1100).mp4",
+    "postedAt": "2026-12-31T16:28:24.590Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18106069976208791",
-      "creationId": "17919609714578075"
-    },
-    "youtube": null
+      "videoId": "vknnr7XQbQA",
+      "url": "https://youtube.com/shorts/vknnr7XQbQA",
+      "privacyStatus": "public"
+    }
   }
 }
