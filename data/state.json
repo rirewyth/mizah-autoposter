@@ -1,11 +1,10 @@
 {
-  "cursor": 741,
+  "cursor": 742,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 953,
+  "totalPosted": 954,
   "totalSkipped": 13,
   "recentCaptionIndexes": [
-    36,
     44,
     45,
     9,
@@ -34,20 +33,22 @@
     46,
     7,
     32,
-    14
+    14,
+    24
   ],
   "lastPost": {
-    "fileId": "1vvIANI0ypxH8jwydUyUTnYMhpFwFrU3W",
-    "fileName": "Tumblr Romantik Videolar (12).mp4",
-    "postedAt": "2026-12-31T02:58:31.689Z",
+    "fileId": "1bAnTdDz-7xa77wA-ng_7_xiUpDH7nb3J",
+    "fileName": "Fail Videolar (18).mp4",
+    "postedAt": "2026-12-31T06:30:23.471Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18447457360179424",
-      "creationId": "17919570837578075"
-    },
-    "youtube": null
+      "videoId": "kzKsEdmYKWw",
+      "url": "https://youtube.com/shorts/kzKsEdmYKWw",
+      "privacyStatus": "public"
+    }
   }
 }
