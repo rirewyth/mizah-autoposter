@@ -1,11 +1,10 @@
 {
-  "cursor": 763,
+  "cursor": 764,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 975,
+  "totalPosted": 976,
   "totalSkipped": 13,
   "recentCaptionIndexes": [
-    22,
     8,
     18,
     47,
@@ -34,20 +33,22 @@
     39,
     10,
     0,
-    34
+    34,
+    40
   ],
   "lastPost": {
-    "fileId": "13mzAGIzUREPuL-GmlehfET1taMBqujFw",
-    "fileName": "Tırmanma Videoları (556).mp4",
-    "postedAt": "2026-12-31T22:58:04.269Z",
+    "fileId": "1wM_g00CvsbPjZerfqnj5057dKrOY0nVl",
+    "fileName": "Tırmanma Videoları (1412).mp4",
+    "postedAt": "2027-01-01T01:25:59.769Z",
     "platforms": [
-      "instagram"
+      "youtube"
     ],
-    "instagram": {
+    "instagram": null,
+    "youtube": {
       "ok": true,
-      "mediaId": "18004785804053083",
-      "creationId": "17919719205578075"
-    },
-    "youtube": null
+      "videoId": "AVaqaS_NjKc",
+      "url": "https://youtube.com/shorts/AVaqaS_NjKc",
+      "privacyStatus": "public"
+    }
   }
 }
