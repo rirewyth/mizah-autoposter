@@ -1,20 +1,10 @@
 {
-  "cursor": 784,
+  "cursor": 794,
   "totalIndexed": 64068,
   "indexedAt": "2026-12-12T17:12:04.275Z",
-  "totalPosted": 996,
+  "totalPosted": 1006,
   "totalSkipped": 13,
   "recentCaptionIndexes": [
-    27,
-    38,
-    30,
-    42,
-    11,
-    39,
-    10,
-    0,
-    34,
-    40,
     15,
     19,
     4,
@@ -34,21 +24,30 @@
     13,
     20,
     7,
-    21
+    21,
+    23,
+    46,
+    9,
+    18,
+    41,
+    11,
+    39,
+    37,
+    30,
+    3
   ],
   "lastPost": {
-    "fileId": "1-ziuLdM0K677DkfcUkP6skOwQH3jJ7Gq",
-    "fileName": "Motor Videoları (861).mp4",
-    "postedAt": "2027-01-01T12:52:46.030Z",
+    "fileId": "1JIF2EFCz-YuExxbXoYzsWnz616sMX9Kl",
+    "fileName": "Viral Videolar (1488).mp4",
+    "postedAt": "2027-01-01T19:09:56.825Z",
     "platforms": [
-      "youtube"
+      "instagram"
     ],
-    "instagram": null,
-    "youtube": {
+    "instagram": {
       "ok": true,
-      "videoId": "dL0RpljWxsg",
-      "url": "https://youtube.com/shorts/dL0RpljWxsg",
-      "privacyStatus": "public"
-    }
+      "mediaId": "18000559548051460",
+      "creationId": "17919875391578075"
+    },
+    "youtube": null
   }
 }
